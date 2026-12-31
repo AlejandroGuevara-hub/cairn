@@ -18,7 +18,7 @@ Un **nodo** es una tarjeta ubicada en el tablero que contiene información. En e
 - El nodo puede crearse en una posición libre del tablero y moverse arrastrándolo; su posición se guarda.
 - En el MVP se trabaja con un solo nodo seleccionado a la vez.
 - Al eliminar un nodo se eliminan también sus conexiones y su pertenencia a capas, con confirmación si tiene contenido o conexiones.
-- Los nodos no tienen un ”nodo raíz” obligatorio ni un orden jerárquico implícito.
+- Los nodos no tienen un “nodo raíz” obligatorio ni un orden jerárquico implícito.
 
 Tipos previstos para después del MVP: `text`, `image`, `video`, `audio`, `link`, `file`, `group` (este último solo agrupa visualmente). Detalle en [Medios y recursos](../04_Dominio/Medios_y_recursos.md).
 
