@@ -1,0 +1,37 @@
+# Node
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+
+# Tauri / Rust
+src-tauri/target/
+target/
+
+# Datos locales de la aplicación
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.db
+*.db-shm
+*.db-wal
+
+# Entorno y secretos
+.env
+.env.*
+*.local
+
+# Editores y sistema
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Obsidian: estado local, no la configuración compartida del baúl
+docs/.obsidian/workspace.json
+docs/.obsidian/workspace-mobile.json
+docs/.obsidian/cache/
+docs/.obsidian/plugins/
+docs/.trash/
