@@ -38,6 +38,7 @@ actualizado: 2026-12-30
 | `aceptado` | Estado de un ADR aprobado. |
 | `rechazado` / `sustituido` | Estado de un ADR descartado o reemplazado. |
 | `plantilla` | Archivo de `_plantillas`; no es normativo. |
+| `borrador` | Nota o registro en elaboración; no es normativo. |
 
 ### Identificadores
 
