@@ -1,0 +1,567 @@
+/* Propuesta 05 · Menhir — alto contraste, geometría monolítica y señales eléctricas */
+
+.theme-menhir {
+  --font-display: "Archivo Black", Impact, "Arial Black", sans-serif;
+  --font-ui: "Inter Tight", "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", monospace;
+  --page-bg: #070707;
+  --app-bg: #0D0D0D;
+  --chrome: #111111;
+  --canvas: #0A0A0A;
+  --surface: #151515;
+  --surface-2: #1F1F1F;
+  --panel: #101010;
+  --border: #2A2A2A;
+  --text: #F5F5F0;
+  --muted: #9B9B95;
+  --faint: #60605B;
+  --accent: #FF5A1F;
+  --accent-contrast: #0A0A0A;
+  --accent-soft: rgba(255, 90, 31, 0.16);
+  --logic: #4D7CFE;
+  --design: #FF5A1F;
+  --selection-border: #FF5A1F;
+  --selection-ring: #FF5A1F;
+  --edge: #454545;
+  --edge-label: #8A8A84;
+  --edge-lit: #FF5A1F;
+  --node-bg: #141414;
+  --node-text: #F5F5F0;
+  --node-muted: #9B9B95;
+  --node-kicker: #9B9B95;
+  --node-border: #343434;
+  --node-hover-border: #FF5A1F;
+  --node-radius: 0px;
+  --node-shadow: 5px 5px 0 #232323;
+  --node-selected-bg: #171717;
+  --node-selected-shadow: 0 0 0 2px #FF5A1F, 6px 6px 0 #FF5A1F;
+  --node-title-font: var(--font-ui);
+  --node-title-weight: 700;
+  --node-title-tracking: -0.02em;
+  --inspector-bg: #101010;
+  --inspector-text: #F5F5F0;
+  --inspector-muted: #9B9B95;
+  --inspector-border: #2A2A2A;
+  --inspector-field: #0A0A0A;
+  --inspector-title-font: var(--font-ui);
+  --chip-bg: #111111;
+  --radius: 5px;
+  --shadow: 0 30px 70px rgba(0, 0, 0, 0.62);
+  --dim-opacity: 0.14;
+  --edge-dim-opacity: 0.08;
+  --canvas-pattern:
+    linear-gradient(rgba(245, 245, 240, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(245, 245, 240, 0.09) 1px, transparent 1px),
+    radial-gradient(circle at 80% 10%, rgba(77, 124, 254, 0.13), transparent 36%),
+    radial-gradient(circle at 15% 88%, rgba(255, 90, 31, 0.11), transparent 38%);
+  --canvas-pattern-size: 80px 80px, 80px 80px, auto, auto;
+  --canvas-pattern-position: -1px -1px, -1px -1px, center, center;
+  --canvas-vignette: rgba(0, 0, 0, 0.55);
+
+  background:
+    radial-gradient(circle at 90% 0%, rgba(255, 90, 31, 0.08), transparent 30%),
+    var(--page-bg);
+}
+
+.theme-menhir[data-theme="light"] {
+  --page-bg: #E8E7E2;
+  --app-bg: #F4F3EF;
+  --chrome: #ECEBE7;
+  --canvas: #ECEBE7;
+  --surface: #FFFFFF;
+  --surface-2: #E0DFDA;
+  --panel: #E9E8E4;
+  --border: #C9C8C2;
+  --text: #0B0B0B;
+  --muted: #5E5E58;
+  --faint: #8C8B84;
+  --accent: #C63E12;
+  --accent-contrast: #FFFFFF;
+  --accent-soft: rgba(198, 62, 18, 0.16);
+  --logic: #1E4FD8;
+  --design: #C63E12;
+  --edge: #A3A29B;
+  --edge-label: #66655F;
+  --edge-lit: #C63E12;
+  --node-bg: #FFFFFF;
+  --node-text: #0B0B0B;
+  --node-muted: #5E5E58;
+  --node-kicker: #55554F;
+  --node-border: #111111;
+  --node-hover-border: #C63E12;
+  --node-shadow: 5px 5px 0 #111111;
+  --node-selected-bg: #FFFFFF;
+  --node-selected-shadow: 0 0 0 2px #C63E12, 6px 6px 0 #111111;
+  --inspector-bg: #F8F7F3;
+  --inspector-text: #0B0B0B;
+  --inspector-muted: #5E5E58;
+  --inspector-border: #C9C8C2;
+  --inspector-field: #FFFFFF;
+  --chip-bg: rgba(248, 247, 243, 0.92);
+  --shadow: 0 30px 70px rgba(40, 40, 35, 0.2);
+  --canvas-pattern:
+    linear-gradient(rgba(11, 11, 11, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 11, 11, 0.08) 1px, transparent 1px),
+    radial-gradient(circle at 80% 10%, rgba(30, 79, 216, 0.1), transparent 36%),
+    radial-gradient(circle at 15% 88%, rgba(198, 62, 18, 0.1), transparent 38%);
+  --canvas-vignette: rgba(100, 100, 95, 0.14);
+
+  background:
+    radial-gradient(circle at 90% 0%, rgba(198, 62, 18, 0.08), transparent 30%),
+    var(--page-bg);
+}
+
+.theme-menhir .proposal-nav {
+  border-bottom-color: var(--border);
+}
+
+.theme-menhir .intro h1 {
+  font-family: var(--font-display);
+  font-size: clamp(3.2rem, 8.4vw, 7.4rem);
+  font-weight: 400;
+  line-height: 0.82;
+  letter-spacing: -0.055em;
+  text-transform: uppercase;
+}
+
+.theme-menhir .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--accent);
+  letter-spacing: 0.14em;
+}
+
+.theme-menhir .eyebrow::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background: var(--accent);
+}
+
+.theme-menhir .intro-copy > p:not(.eyebrow) {
+  max-width: 60ch;
+}
+
+.theme-menhir .app-window {
+  border-radius: 5px;
+  border-color: var(--border);
+}
+
+.theme-menhir .app-topbar {
+  height: 56px;
+  background: var(--chrome);
+}
+
+.theme-menhir .brand-name {
+  font-family: var(--font-display);
+  font-size: 0.99rem;
+  font-weight: 400;
+  letter-spacing: 0.005em;
+  text-transform: uppercase;
+}
+
+.theme-menhir .brand-mark {
+  color: var(--accent);
+}
+
+.theme-menhir .project-crumb {
+  font-family: var(--font-mono);
+  font-size: 0.63rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.theme-menhir .topbar-chip {
+  border-radius: 0;
+  background: transparent;
+  color: var(--accent);
+  letter-spacing: 0.12em;
+}
+
+.theme-menhir .topbar-action {
+  border-radius: 0;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 0.63rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.theme-menhir .topbar-action span {
+  color: var(--accent);
+}
+
+.theme-menhir .avatar {
+  border-radius: 0;
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 400;
+}
+
+/* Estructura: pestañas de capas arriba, lámina enmarcada e inspector columnar */
+
+.layout-menhir .app-body {
+  grid-template-columns: minmax(0, 1fr) 356px;
+  grid-template-areas:
+    "layers layers"
+    "canvas inspector";
+  grid-template-rows: 56px minmax(0, 1fr);
+}
+
+.layout-menhir .layers {
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  padding: 0 18px;
+  border-right: 0;
+  border-bottom: 1px solid var(--border);
+  background: var(--panel);
+}
+
+.layout-menhir .layers-head {
+  align-items: center;
+  gap: 8px;
+  margin-right: 6px;
+}
+
+.layout-menhir .layers-title {
+  color: var(--muted);
+  font-size: 0.57rem;
+  letter-spacing: 0.14em;
+  white-space: nowrap;
+}
+
+.layout-menhir .layers-count {
+  color: var(--accent);
+  font-size: 0.57rem;
+  white-space: nowrap;
+}
+
+.layout-menhir .layer-list {
+  flex-direction: row;
+  gap: 0;
+  height: 100%;
+}
+
+.layout-menhir .layer-btn {
+  width: auto;
+  height: 100%;
+  gap: 8px;
+  padding: 0 20px;
+  border: 0;
+  border-left: 1px solid var(--border);
+  border-radius: 0;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+.layout-menhir .layer-btn:last-child {
+  border-right: 1px solid var(--border);
+}
+
+.layout-menhir .layer-btn:hover {
+  background: var(--surface);
+  color: var(--text);
+}
+
+.layout-menhir .layer-btn.is-active {
+  border-color: var(--accent);
+  border-radius: 0;
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.layout-menhir .layer-btn.is-active:hover {
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.layout-menhir .layer-btn.is-active .layer-dot {
+  background: var(--accent-contrast);
+  opacity: 0.82;
+}
+
+.layout-menhir .layer-index,
+.layout-menhir .layer-count {
+  display: none;
+}
+
+.layout-menhir .layer-name {
+  flex: none;
+  gap: 7px;
+}
+
+.layout-menhir .layers-foot {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 0 auto;
+  padding: 0;
+  border-top: 0;
+}
+
+.layout-menhir .layers-foot-title {
+  display: none;
+}
+
+.layout-menhir .rest-switch {
+  border-radius: 2px;
+  background: var(--app-bg);
+}
+
+.layout-menhir .rest-switch button {
+  padding: 6px 10px;
+  border-radius: 1px;
+  font-family: var(--font-mono);
+  font-size: 0.61rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.layout-menhir .canvas-wrap {
+  margin: 18px 16px 18px 18px;
+  border: 2px solid var(--text);
+  border-radius: 0;
+}
+
+.layout-menhir .canvas-meta {
+  top: 16px;
+  left: 18px;
+}
+
+.layout-menhir .canvas-label {
+  border-radius: 2px;
+  background: var(--chip-bg);
+  color: var(--text);
+  letter-spacing: 0.1em;
+}
+
+.layout-menhir .canvas-hint {
+  color: var(--muted);
+  font-size: 0.57rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.layout-menhir .canvas-zoom {
+  top: 16px;
+  right: 18px;
+  border-radius: 2px;
+  background: var(--chip-bg);
+}
+
+.layout-menhir .zoom-btn {
+  border-radius: 1px;
+}
+
+.layout-menhir .graph-host {
+  inset: 56px 20px 20px;
+}
+
+/* Nodos monolito */
+
+.layout-menhir .node {
+  border: 1px solid var(--node-border);
+  border-radius: 0;
+  background: var(--node-bg);
+}
+
+.layout-menhir .node--hub {
+  --node-bg: #191919;
+  --node-selected-bg: #1C1C1C;
+}
+
+.theme-menhir[data-theme="light"] .layout-menhir .node--hub {
+  --node-bg: #FFFFFF;
+  --node-selected-bg: #FFFFFF;
+}
+
+.layout-menhir .node.is-selected::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 4px;
+  background: var(--accent);
+}
+
+.layout-menhir .node-kicker {
+  color: var(--node-kicker);
+  letter-spacing: 0.12em;
+}
+
+.layout-menhir .node h3 {
+  font-family: var(--font-ui);
+  font-size: clamp(10px, 1.3cqw, 16px);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.025em;
+}
+
+.layout-menhir .node--hub h3 {
+  font-size: clamp(11px, 1.42cqw, 18px);
+}
+
+.layout-menhir .edge {
+  stroke-width: 1.5;
+}
+
+.layout-menhir .edge-label {
+  font-size: 8.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Inspector columnar */
+
+.layout-menhir .inspector {
+  border-left: 1px solid var(--border);
+}
+
+.layout-menhir .inspector-head {
+  padding: 20px 20px 14px;
+  border-bottom: 1px solid var(--border);
+}
+
+.layout-menhir .inspector-head h2 {
+  font-family: var(--font-ui);
+  font-size: 1.38rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.layout-menhir .inspector-state {
+  width: 9px;
+  height: 9px;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.layout-menhir .inspector-tags {
+  gap: 6px;
+  padding: 14px 20px;
+}
+
+.layout-menhir .tag {
+  border-radius: 0;
+  background: transparent;
+  padding: 5px 7px;
+  font-size: 0.59rem;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.layout-menhir .inspector-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  padding: 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.layout-menhir .inspector-tab {
+  margin: 0;
+  padding: 11px 20px;
+  border: 0;
+  border-right: 1px solid var(--border);
+  border-radius: 0;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.61rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.layout-menhir .inspector-tab:last-child {
+  border-right: 0;
+}
+
+.layout-menhir .inspector-tab:hover {
+  background: var(--surface);
+  color: var(--text);
+}
+
+.layout-menhir .inspector-tab[aria-selected="true"] {
+  border-bottom: 0;
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.layout-menhir .inspector-tab[aria-selected="true"]:hover {
+  background: var(--accent);
+  color: var(--accent-contrast);
+}
+
+.layout-menhir .inspector-panel {
+  padding: 18px 20px;
+}
+
+.layout-menhir .note-editor {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  line-height: 1.72;
+}
+
+.layout-menhir .note-preview h1 {
+  font-family: var(--font-ui);
+  font-size: 1.48rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.layout-menhir .note-preview blockquote {
+  border-left: 3px solid var(--accent);
+  border-radius: 0;
+  background: var(--inspector-field);
+}
+
+.layout-menhir .inspector-foot {
+  padding: 11px 20px;
+  font-size: 0.57rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.layout-menhir .save-dot {
+  border-radius: 0;
+}
+
+.layout-menhir .app-status {
+  background: var(--chrome);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.layout-menhir .status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 0;
+  background: var(--accent);
+}
+
+@media (max-width: 1100px) {
+  .layout-menhir .app-body {
+    grid-template-columns: minmax(0, 1fr) 316px;
+  }
+
+  .layout-menhir .layers-title {
+    display: none;
+  }
+
+  .layout-menhir .layer-btn {
+    padding: 0 14px;
+  }
+
+  .layout-menhir .canvas-hint {
+    display: none;
+  }
+}
