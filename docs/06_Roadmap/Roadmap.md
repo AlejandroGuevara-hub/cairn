@@ -4,7 +4,7 @@ tipo: nota
 estado: vigente
 alcance: roadmap
 fase: 0
-actualizado: 2026-12-30
+actualizado: 2027-01-01
 ---
 
 # Roadmap
@@ -16,7 +16,7 @@ Cada fase se ejecuta en orden, con varios commits atómicos en español y push a
 | Fase | Objetivo | Estado | Tag |
 |---|---|---|---|
 | 0 | Baúl de Obsidian con la documentación normativa | Completada (2026-12-30) | `fase-0-baul` |
-| 1 | Identidad visual de Cairn | Siguiente | `fase-1-identidad` |
+| 1 | Identidad visual de Cairn | En curso: propuestas entregadas (2027-01-01), pendiente elección | `fase-1-identidad` |
 | 2 | Esqueleto navegable en Tauri 2 | Pendiente | `fase-2-esqueleto` |
 | 3 | MVP funcional en Windows | Pendiente | `fase-3-mvp` |
 | Post-MVP | Capas, medios, búsqueda, exportación, Android, colaboración | Documentado, sin fechas | — |
@@ -31,7 +31,9 @@ Cada fase se ejecuta en orden, con varios commits atómicos en español y push a
 
 **Objetivo:** definir la marca Cairn y el lenguaje visual del tablero antes de escribir la aplicación.
 
-- Concepto de marca y tres direcciones visuales; el usuario elige una.
+**Estado (2027-01-01):** entregadas cinco propuestas visuales interactivas (Hito, Topografía, Marea, Grabado y Menhir) en la [galería comparativa](../02_Identidad/propuestas/index.html), con [nota de entrega](../02_Identidad/propuestas/README.md). Son propuestas no normativas; falta la elección del usuario.
+
+- Concepto de marca y cinco direcciones visuales; el usuario elige una base y posibles mezclas.
 - Logo y símbolo SVG, versiones y favicon.
 - Tema oscuro: paleta, tipografía open source, escala, espaciado, radios, sombras y movimiento.
 - Lenguaje visual de fondo, nodos, conexiones, etiquetas, selección, capas atenuadas y LOD.

@@ -4,7 +4,7 @@ tipo: nota
 estado: pendiente
 alcance: identidad
 fase: 1
-actualizado: 2026-12-30
+actualizado: 2027-01-01
 ---
 
 # Identidad visual
@@ -22,7 +22,7 @@ Esta nota es el punto de entrada de la identidad de marca y de interfaz. **Su co
 ## Entregables de Fase 1
 
 1. Concepto de marca y usos del nombre.
-2. Tres direcciones visuales iniciales; el usuario elige una antes de fijar assets.
+2. Direcciones visuales iniciales; se prepararon cinco propuestas y el usuario elige una base antes de fijar assets.
 3. Logo y símbolo en SVG: versión principal, horizontal, monocromo y favicon.
 4. Tema oscuro: paleta, superficies, tinta, acento, colores semánticos y colores de capas, con contrastes accesibles.
 5. Tipografía open source, escala tipográfica, espaciado, radios, sombras y movimiento.
@@ -30,8 +30,18 @@ Esta nota es el punto de entrada de la identidad de marca y de interfaz. **Su co
 7. Style tile en SVG y tokens de diseño documentados.
 8. Notas de identidad por tema, sin mezclar reglas de marca con reglas de producto o arquitectura.
 
+## Propuestas en revisión (2027-01-01)
+
+Hay cinco direcciones visuales interactivas para comparar: **Hito**, **Topografía**, **Marea**, **Grabado** y **Menhir**. Cada una incluye paleta, tipografía, mock de tablero con nodos y conexiones, tema oscuro y claro, capas, inspector y edición de nodos.
+
+- [Abrir la galería comparativa](propuestas/index.html)
+- [Leer la entrega y la tabla comparativa](propuestas/README.md)
+
+**Son propuestas no normativas.** La identidad sigue pendiente hasta que el usuario elija una dirección base y las piezas que quiera mezclar. Después se fijarán tokens, logo y assets definitivos.
+
 ## Preguntas abiertas
 
+- ¿Qué dirección o mezcla elige el usuario como base? ¿Qué toma de cada propuesta?
 - ¿Qué elementos concretos de Orca quiere tomar el usuario? La referencia se indicó, pero falta precisar cuáles.
 - ¿Se busca un símbolo abstracto de piedras apiladas, una marca tipográfica o ambos?
 - ¿Qué acento cromático debe acompañar al tema oscuro?
@@ -39,6 +49,7 @@ Esta nota es el punto de entrada de la identidad de marca y de interfaz. **Su co
 
 ## Relacionados
 
+- [Propuestas de identidad](propuestas/README.md)
 - [Visión](../01_Producto/Vision.md)
 - [Atajos y accesibilidad](../03_Experiencia/Atajos_y_accesibilidad.md)
 - [Referencias visuales](../10_Referencias/Referencias_visuales.md)

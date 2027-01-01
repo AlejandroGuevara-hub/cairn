@@ -30,7 +30,7 @@ Lee primero esta secuencia base y después las notas del ámbito de tu tarea. No
 
 ### Identidad y experiencia visual
 
-- [Identidad visual](../02_Identidad/Identidad_visual.md) (IDN-000) y notas de identidad de Fase 1
+- [Identidad visual](../02_Identidad/Identidad_visual.md) (IDN-000) y [propuestas de identidad](../02_Identidad/propuestas/README.md) (IDN-001)
 - [Referencias visuales](../10_Referencias/Referencias_visuales.md) (REF-001)
 - [Navegación del tablero](../03_Experiencia/Navegacion_del_tablero.md) (EXP-001)
 - [Nodos y conexiones](../03_Experiencia/Nodos_y_conexiones.md) (EXP-002)

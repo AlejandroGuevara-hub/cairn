@@ -6,8 +6,9 @@ El nombre viene de los *cairns*: montones de piedras que los caminantes dejan pa
 
 ## Estado
 
-**Fase 0 completada:** baúl de documentación. Todavía no hay código de la aplicación. La siguiente fase es la identidad visual y después el esqueleto navegable.
+**Fase 1 en curso:** cinco propuestas de identidad visual listas para revisión. Todavía no hay código de la aplicación; después viene el esqueleto navegable.
 
+- [Propuestas de identidad visual](docs/02_Identidad/propuestas/index.html)
 - [Estado del proyecto](docs/00_Inicio/Estado_del_proyecto.md)
 - [Hoja de ruta](docs/06_Roadmap/Roadmap.md)
 
