@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dirección en revisión · Menhir + Grabado — Cairn</title>
+  <meta name="description" content="Dirección visual en revisión para Cairn: estructura y tipografía de Menhir, paleta y fondo de Grabado, selector de capas flotante de Hito.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&amp;family=Inter+Tight:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../propuestas/assets/proposal-base.css">
+  <link rel="stylesheet" href="styles.css">
+  <script src="../propuestas/assets/proposal.js" defer></script>
+</head>
+<body class="proposal-page theme-cairn" data-theme="dark">
+  <a class="skip-link" href="#tablero">Saltar al tablero</a>
+
+  <header class="proposal-nav">
+    <a class="back-link" href="../propuestas/index.html"><span aria-hidden="true">←</span> Todas las propuestas</a>
+    <span class="proposal-id">Dirección en revisión</span>
+    <div class="theme-switch" role="group" aria-label="Tema de la dirección">
+      <button type="button" data-set-theme="dark" aria-pressed="true">Oscuro</button>
+      <button type="button" data-set-theme="light" aria-pressed="false">Claro</button>
+    </div>
+  </header>
+
+  <main class="proposal">
+    <section class="intro">
+      <div class="intro-copy">
+        <p class="eyebrow">Fase 1 · Menhir con Grabado</p>
+        <h1>Menhir</h1>
+        <p>La estructura y la tipografía de Menhir con la paleta y el fondo de Grabado: papel, tinta y óxido sobre el tablero enmarcado. El selector de capas hereda la cápsula flotante de Hito y se queda sin puntos ni cuadritos decorativos.</p>
+      </div>
+      <dl class="identity-facts">
+        <div class="fact">
+          <dt>Paleta oscura</dt>
+          <dd>
+            <div class="swatches" aria-label="Tinta, papel, óxido, verdigrís y hueso">
+              <span class="swatch" style="--sw:#17140F" title="#17140F"></span>
+              <span class="swatch" style="--sw:#EFE5D3" title="#EFE5D3"></span>
+              <span class="swatch" style="--sw:#D46743" title="#D46743"></span>
+              <span class="swatch" style="--sw:#4F8F85" title="#4F8F85"></span>
+              <span class="swatch" style="--sw:#EFE6D6" title="#EFE6D6"></span>
+            </div>
+          </dd>
+        </div>
+        <div class="fact">
+          <dt>Tipografía</dt>
+          <dd class="font-stack">
+            <span class="font-display">Archivo Black</span>
+            <span class="font-ui">Inter Tight</span>
+            <span class="font-mono">JetBrains Mono</span>
+          </dd>
+        </div>
+        <div class="fact">
+          <dt>Estructura</dt>
+          <dd>Lámina enmarcada<br>Capas flotantes · Inspector columnar</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="app-window layout-cairn" aria-label="Vista previa de la dirección Menhir con la paleta de Grabado">
+      <header class="app-topbar">
+        <div class="brand">
+          <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true">
+            <path d="M5.5 26.5 9 21.2c.7-1 1.8-1.6 3-1.6h12c1.2 0 2.3.6 3 1.6l3.5 5.3c.8 1.2-.1 2.8-1.6 2.8H7.1c-1.5 0-2.4-1.6-1.6-2.8Z" fill="currentColor"/>
+            <path d="M11.4 17.4 14 12.6c.6-1.1 1.8-1.8 3-1.8h2c1.2 0 2.4.7 3 1.8l2.6 4.8c.7 1.2-.2 2.7-1.6 2.7H13c-1.4 0-2.3-1.5-1.6-2.7Z" fill="currentColor" opacity=".82"/>
+            <path d="M15.7 9.2 17 6.8c.4-.8 1.2-1.3 2.1-1.3s1.7.5 2.1 1.3l1.3 2.4c.6 1.1-.2 2.5-1.5 2.5h-3.8c-1.3 0-2.1-1.4-1.5-2.5Z" fill="currentColor" opacity=".62"/>
+          </svg>
+          <span class="brand-name">Cairn</span>
+        </div>
+        <span class="topbar-sep" aria-hidden="true"></span>
+        <nav class="project-crumb" aria-label="Ubicación del proyecto">
+          <span>Atlas</span><span class="crumb-sep" aria-hidden="true">/</span><strong>Identidad</strong>
+        </nav>
+        <div class="topbar-tools">
+          <span class="topbar-chip">Local</span>
+          <span class="topbar-action" aria-hidden="true"><span>＋</span> Nuevo nodo</span>
+          <span class="avatar" aria-hidden="true">A</span>
+        </div>
+      </header>
+
+      <div class="app-body">
+        <aside class="layers" aria-label="Capas de foco">
+          <div class="layers-head">
+            <span class="layers-title">Capas de foco</span>
+            <span class="layers-count" data-focus-label>Todas (8)</span>
+          </div>
+          <div class="layer-list" role="group" aria-label="Filtrar por capa">
+            <button class="layer-btn is-active" type="button" data-layer="all" aria-pressed="true">
+              <span class="layer-index">00</span>
+              <span class="layer-name">Todo</span>
+              <span class="layer-count">8</span>
+            </button>
+            <button class="layer-btn" type="button" data-layer="logic" aria-pressed="false">
+              <span class="layer-index">01</span>
+              <span class="layer-name">Lógica</span>
+              <span class="layer-count">5</span>
+            </button>
+            <button class="layer-btn" type="button" data-layer="design" aria-pressed="false">
+              <span class="layer-index">02</span>
+              <span class="layer-name">Diseño</span>
+              <span class="layer-count">5</span>
+            </button>
+          </div>
+          <div class="layers-foot">
+            <span class="layers-foot-title">El resto</span>
+            <div class="rest-switch" role="group" aria-label="Nodos fuera de la capa">
+              <button type="button" data-rest="dim" aria-pressed="true">Atenuar</button>
+              <button type="button" data-rest="hide" aria-pressed="false">Ocultar</button>
+            </div>
+          </div>
+        </aside>
+
+        <section class="canvas-wrap" id="tablero" aria-label="Tablero de ejemplo">
+          <div class="canvas-bg" aria-hidden="true"></div>
+          <div class="canvas-meta">
+            <span class="canvas-label">Atlas / Identidad</span>
+            <span class="canvas-hint" data-focus-canvas>Todas las capas</span>
+          </div>
+          <div class="canvas-zoom" aria-hidden="true">
+            <span class="zoom-btn">−</span>
+            <span class="zoom-value">100%</span>
+            <span class="zoom-btn">＋</span>
+          </div>
+
+          <div class="graph-host">
+            <div class="graph" data-board data-rest="dim">
+              <svg class="edges" viewBox="0 0 1000 620" aria-hidden="true">
+                <g class="edge-group" data-from="root" data-to="logic">
+                  <path class="edge" d="M 398.1 247 C 361.5 212.3, 349.8 232.7, 313.2 198"/>
+                  <text class="edge-label" x="355.7" y="222.5" dy="-5">organiza</text>
+                </g>
+                <g class="edge-group" data-from="root" data-to="design">
+                  <path class="edge" d="M 579.6 246.9 C 636.3 229.4, 622.2 205.6, 678.8 188.1"/>
+                  <text class="edge-label" x="629.2" y="217.5" dy="-5">se expresa</text>
+                </g>
+                <g class="edge-group" data-from="logic" data-to="arch">
+                  <path class="edge" d="M 211.8 202.4 C 175 259.8, 205 270.2, 168.2 327.6"/>
+                  <text class="edge-label" x="190" y="265" dy="-5">sostiene</text>
+                </g>
+                <g class="edge-group" data-from="logic" data-to="research">
+                  <path class="edge" d="M 235.7 202.9 C 218.3 338.4, 281.7 331.6, 264.3 467.1"/>
+                  <text class="edge-label" x="250" y="335" dy="-5">parte de</text>
+                </g>
+                <g class="edge-group" data-from="logic" data-to="spec">
+                  <path class="edge" d="M 294.8 199 C 403.6 331.4, 451.8 267.6, 560.6 400"/>
+                  <text class="edge-label" x="427.7" y="299.5" dy="-5">define</text>
+                </g>
+                <g class="edge-group" data-from="design" data-to="spec">
+                  <path class="edge" d="M 740.4 192.4 C 677.5 285.3, 726.6 303.7, 663.8 396.6"/>
+                  <text class="edge-label" x="702.1" y="294.5" dy="-5">vestirá</text>
+                </g>
+                <g class="edge-group" data-from="design" data-to="typo">
+                  <path class="edge" d="M 806.5 190.3 C 816.5 208.2, 823.5 201.8, 833.5 219.7"/>
+                  <text class="edge-label" x="820" y="205" dy="-5">elige</text>
+                </g>
+                <g class="edge-group" data-from="design" data-to="refs">
+                  <path class="edge" d="M 775.8 192.6 C 784.7 351.7, 855.9 330.3, 864.8 489.4"/>
+                  <text class="edge-label" x="820.3" y="341" dy="-5">dialoga</text>
+                </g>
+                <g class="edge-group" data-from="research" data-to="refs">
+                  <path class="edge edge--cross" d="M 368 528 C 505 612, 690 618, 795 552"/>
+                  <text class="edge-label" x="583" y="590" dy="-5">contrasta</text>
+                </g>
+              </svg>
+
+              <article class="node node--hub" data-node="root" data-layers="logic design" role="button" tabindex="0" aria-pressed="false" aria-label="Nodo Mapa del proyecto" style="--x:49%; --y:48.4%; --w:22cqw; --h:9.6cqw;">
+                <span class="node-kicker">Proyecto</span>
+                <h3>Mapa del proyecto</h3>
+                <p>12 nodos · 9 conexiones</p>
+              </article>
+
+              <article class="node" data-node="logic" data-layers="logic" role="button" tabindex="0" aria-pressed="false" aria-label="Nodo Lógica del producto" style="--x:23%; --y:24.2%; --w:19.5cqw; --h:8.6cqw;">
+                <span class="node-kicker">Capa lógica</span>
+                <h3>Lógica del producto</h3>
+                <p>5 nodos · 4 conexiones</p>
+              </article>
+
+              <article class="node" data-node="design" data-layers="design" role="button" tabindex="0" aria-pressed="false" aria-label="Nodo Diseño" style="--x:76%; --y:22.6%; --w:17.5cqw; --h:8.6cqw;">
+                <span class="node-kicker">Capa de diseño</span>
+                <h3>Diseño</h3>
+                <p>Sistema, tono y forma</p>
+              </article>
+
+              <article class="node" data-node="arch" data-layers="logic" role="button" tabindex="0" aria-pressed="false" aria-label="Nodo Arquitectura" style="--x:15%; --y:61.3%; --w:18.5cqw; --h:8.6cqw;">
+                <span class="node-kicker">Técnica</span>
+                <h3>Arquitectura</h3>
+                <p>Límites y decisiones</p>
+              </article>
+
+              <article class="node" data-node="research" data-layers="logic" role="button" tabindex="0" aria-pressed="false" aria-label="Nodo Investigación" style="--x:27%; --y:83.9%; --w:19cqw; --h:8.6cqw;">
+                <span class="node-kicker">Exploración</span>
+                <h3>Investigación</h3>
+                <p>Preguntas abiertas</p>
+              </article>
+
+              <article class="node is-selected" data-node="spec" data-layers="logic design" role="button" tabindex="0" aria-pressed="true" aria-label="Nodo Sistema visual" style="--x:64%; --y:74.2%; --w:23.5cqw; --h:10.8cqw;">
+                <span class="node-kicker">Nota · Markdown</span>
+                <h3>Sistema visual</h3>
+                <p>Identidad en construcción</p>
+              </article>
+
+              <article class="node" data-node="typo" data-layers="design" role="button" tabindex="0" aria-pressed="false" aria-label="Nodo Tipografía y color" style="--x:88%; --y:43.5%; --w:17.5cqw; --h:8.6cqw;">
+                <span class="node-kicker">Recursos</span>
+                <h3>Tipografía y color</h3>
+                <p>Escala · paleta</p>
+              </article>
+
+              <article class="node" data-node="refs" data-layers="design" role="button" tabindex="0" aria-pressed="false" aria-label="Nodo Referencias" style="--x:88%; --y:87.1%; --w:16.5cqw; --h:8.2cqw;">
+                <span class="node-kicker">Biblioteca</span>
+                <h3>Referencias</h3>
+                <p>5 lecturas</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <aside class="inspector" aria-label="Inspector del nodo">
+          <header class="inspector-head">
+            <div>
+              <p class="inspector-eyebrow">Nodo seleccionado</p>
+              <h2 data-inspector-title>Sistema visual</h2>
+            </div>
+          </header>
+          <div class="inspector-tags" data-inspector-tags>
+            <span class="tag">#identidad</span>
+            <span class="tag">#decisión</span>
+          </div>
+          <div class="inspector-tabs" role="tablist" aria-label="Modo del inspector">
+            <button class="inspector-tab is-active" role="tab" type="button" data-tab="edit" aria-selected="true" aria-controls="panel-edit">Editar</button>
+            <button class="inspector-tab" role="tab" type="button" data-tab="preview" aria-selected="false" aria-controls="panel-preview" tabindex="-1">Vista previa</button>
+          </div>
+          <div class="inspector-panel" id="panel-edit" data-panel="edit" role="tabpanel">
+            <textarea class="note-editor" data-editor spellcheck="false" aria-label="Contenido Markdown del nodo"># Sistema visual
+
+La identidad de Cairn traduce el **montón de piedras** en un lenguaje sereno: piedra, tinta y una señal cálida.
+
+## Decisiones
+- El contenido manda; la interfaz se retira.
+- Las capas atenúan, no decoran.
+- Cada nodo es un hito; cada conexión, un camino.
+
+> Propuesta de dirección visual para revisar contigo.</textarea>
+          </div>
+          <div class="inspector-panel" id="panel-preview" data-panel="preview" role="tabpanel" hidden>
+            <div class="note-preview" data-preview></div>
+          </div>
+          <footer class="inspector-foot">
+            Guardado local
+            <span class="word-count" data-word-count>53 palabras</span>
+          </footer>
+        </aside>
+      </div>
+
+      <footer class="app-status">
+        <span class="status-left">Guardado local</span>
+        <span>3 capas · 8 nodos</span>
+        <span class="status-right">v0.1 · dirección en revisión</span>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
