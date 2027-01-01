@@ -1,7 +1,7 @@
 ---
 id: IDN-000
 tipo: nota
-estado: pendiente
+estado: vigente
 alcance: identidad
 fase: 1
 actualizado: 2027-01-01
@@ -9,51 +9,64 @@ actualizado: 2027-01-01
 
 # Identidad visual
 
-Esta nota es el punto de entrada de la identidad de marca y de interfaz. **Su contenido normativo se define en la Fase 1.** Hasta entonces no hay colores, fuentes, logo ni tokens aprobados.
+Punto de entrada de la identidad de marca y de interfaz de Cairn. **Aprobada y cerrada el 2027-01-01**; sustituye la etapa de propuestas abiertas.
 
-## Base confirmada
+## Dirección aprobada
 
-- **Nombre:** Cairn, inspirado en los montones de piedras que marcan rutas.
-- **Tema:** oscuro para el MVP, con la arquitectura preparada para añadir el tema claro después.
-- **Referencias visuales:** Canva, Figma, Miro, Obsidian Canvas, Orca y Heptabase. El detalle de qué tomar de cada una está en [Referencias visuales](../10_Referencias/Referencias_visuales.md).
-- **Personalidad deseada:** clara, espacial, precisa y tranquila; que el contenido y las conexiones sean los protagonistas.
-- **La identidad debe cubrir,** además de la marca, el lenguaje visual del tablero: fondo, nodos, conexiones, etiquetas, selección, capas atenuadas y niveles de zoom.
+**Menhir + Grabado + capas de Hito + Nova Round.**
+
+- **Menhir:** lámina enmarcada, inspector columnar, jerarquía en mayúsculas, radios duros y detalles sin concesiones.
+- **Grabado:** paleta cálida de tinta, papel, óxido y verdigrís; nodos y inspector de papel; fondo con grano, retícula tenue y degradado cálido; variante clara de papel.
+- **Hito:** selector de capas flotante en cápsula arriba a la izquierda, con Todo, Lógica, Diseño y el conmutador Atenuar/Ocultar.
+- **Nova Round:** voz principal en logotipo, titulares, interfaz y nodos; **JetBrains Mono** para editor, metadatos y código.
+- **Sin adornos:** se retiran puntos y cuadritos decorativos (`inspector-state`, `node-dots`, `layer-dot`, `save-dot`, `status-dot`, cuadrito del eyebrow y barra lateral de selección).
 
 ## Entregables de Fase 1
 
-1. Concepto de marca y usos del nombre.
-2. Direcciones visuales iniciales; se prepararon cinco propuestas y el usuario elige una base antes de fijar assets.
-3. Logo y símbolo en SVG: versión principal, horizontal, monocromo y favicon.
-4. Tema oscuro: paleta, superficies, tinta, acento, colores semánticos y colores de capas, con contrastes accesibles.
-5. Tipografía open source, escala tipográfica, espaciado, radios, sombras y movimiento.
-6. Lenguaje visual del tablero y de los estados de interacción.
-7. Style tile en SVG y tokens de diseño documentados.
-8. Notas de identidad por tema, sin mezclar reglas de marca con reglas de producto o arquitectura.
+| Entregable | Dónde vive | Estado |
+|---|---|---|
+| Concepto de marca y usos del nombre | [Marca](Marca.md) | Aprobado |
+| Direcciones visuales iniciales | [Propuestas y archivo](propuestas/index.html); [dirección aprobada](direccion-elegida/index.html) | Cinco propuestas entregadas; Menhir elegida como base |
+| Logo y símbolo SVG | [logo principal](assets/logo-principal.svg), [horizontal](assets/logo-horizontal.svg), [monocromo](assets/logo-monocromo.svg), [símbolo](assets/simbolo.svg) y [favicon](assets/favicon.svg) | Aprobados |
+| Tema oscuro y claro: paleta, superficies, tinta, acento, capas y contrastes | [Tokens](Tokens.md) y [tokens.css](assets/tokens.css) | Aprobado; tema oscuro principal, claro preparado |
+| Tipografía, escala, espaciado, radios, sombras y movimiento | [Tipografía](Tipografia.md) y [Tokens](Tokens.md) | Aprobado |
+| Lenguaje visual del tablero y estados | [Estilo del tablero](Estilo_del_tablero.md) | Aprobado |
+| Style tile SVG | [style-tile.svg](assets/style-tile.svg) | Entregado |
+| Notas de identidad separadas | Esta nota, [Marca](Marca.md), [Tipografía](Tipografia.md), [Tokens](Tokens.md) y [Estilo del tablero](Estilo_del_tablero.md) | Vigentes |
 
-## Propuestas en revisión (2027-01-01)
+## Decisiones cerradas
 
-Hay cinco direcciones visuales interactivas para comparar: **Hito**, **Topografía**, **Marea**, **Grabado** y **Menhir**. Cada una incluye paleta, tipografía, mock de tablero con nodos y conexiones, tema oscuro y claro, capas, inspector y edición de nodos.
+- Nombre **Cairn**, símbolo de tres piedras y logotipo en Nova Round convertido a curvas.
+- Tema oscuro principal con tema claro equivalente; los contrastes de texto cumplen AA en las combinaciones documentadas.
+- Nodos e inspector de papel, geometría recta, sombras duras y acento óxido.
+- Capas en cápsula flotante de Hito; el resto se atenúa al 15 % o se oculta.
+- Sin puntos, cuadritos ni ornamentos sin función.
+- Nova Round 400 sin negrita sintética; JetBrains Mono para lo técnico.
+- Fuentes open source; la app final las empaquetará localmente y no dependerá de red.
 
-- [Abrir la galería comparativa](propuestas/index.html)
-- [Leer la entrega y la tabla comparativa](propuestas/README.md)
+## Cómo verla
 
-**Son propuestas no normativas.** La identidad sigue pendiente hasta que el usuario apruebe la dirección y las piezas que quiera mezclar. Después se fijarán tokens, logo y assets definitivos.
-
-### Dirección base elegida: Menhir (en revisión)
-
-El usuario eligió **Menhir** como base. La [dirección en revisión](direccion-elegida/index.html) combina la estructura y tipografía de Menhir con la paleta y el fondo de Grabado, el selector de capas flotante de Hito y sin adornos de puntos o cuadritos. Está pendiente de confirmación visual; ver [nota de la dirección](direccion-elegida/README.md).
+- [Prototipo interactivo aprobado](direccion-elegida/index.html): tema oscuro/claro, capas, nodos, inspector y vista previa.
+- [Style tile](assets/style-tile.svg): resumen visual de marca, paleta, tipografía, tablero y reglas.
+- [Galería de propuestas originales](propuestas/index.html): archivo comparativo, no normativo.
+- [tokens.css](assets/tokens.css): valores listos para consumo en Fase 2.
 
 ## Preguntas abiertas
 
-- ¿La dirección en revisión (Menhir + Grabado + capas de Hito) va en la dirección correcta? ¿Qué ajustar?
-- ¿Qué elementos concretos de Orca quiere tomar el usuario? La referencia se indicó, pero falta precisar cuáles.
-- ¿Se busca un símbolo abstracto de piedras apiladas, una marca tipográfica o ambos?
-- ¿Qué acento cromático debe acompañar al tema oscuro?
-- ¿Qué fuentes open source encajan mejor con la marca y con textos largos en nodos?
+La identidad visual está cerrada. Quedan pendientes de implementación, no de diseño:
+
+- **Packaging de fuentes:** empaquetar Nova Round y JetBrains Mono con sus licencias OFL en Fase 2.
+- **Legibilidad en producción:** validar Nova Round en notas largas, zoom al 200 % y tamaños reales de ventana en Fase 2/3.
+- **LOD del tablero:** calibrar los umbrales de zoom que ocultan etiquetas y metadatos en Fase 2/3, respetando [Estilo del tablero](Estilo_del_tablero.md).
+- **Orca:** precisar qué elementos concretos de la referencia se retomarán en fases posteriores; no bloquea la identidad.
 
 ## Relacionados
 
-- [Propuestas de identidad](propuestas/README.md)
+- [Marca](Marca.md)
+- [Tipografía](Tipografia.md)
+- [Tokens](Tokens.md)
+- [Estilo del tablero](Estilo_del_tablero.md)
+- [Propuestas originales](propuestas/README.md)
 - [Visión](../01_Producto/Vision.md)
 - [Atajos y accesibilidad](../03_Experiencia/Atajos_y_accesibilidad.md)
 - [Referencias visuales](../10_Referencias/Referencias_visuales.md)
