@@ -1,9 +1,9 @@
-/* Fase 1 · Dirección en revisión — estructura y tipografía de Menhir,
-   paleta y fondo de Grabado, selector de capas flotante de Hito. */
+/* Fase 1 · Identidad Cairn — estructura de Menhir, paleta y fondo de Grabado,
+   selector de capas flotante de Hito y Nova Round como fuente principal. */
 
 .theme-cairn {
-  --font-display: "Archivo Black", Impact, "Arial Black", sans-serif;
-  --font-ui: "Inter Tight", "Segoe UI", sans-serif;
+  --font-display: "Nova Round", "Segoe UI", system-ui, sans-serif;
+  --font-ui: "Nova Round", "Segoe UI", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", "Cascadia Mono", monospace;
   --page-bg: #0C0B09;
   --app-bg: #14120E;
@@ -15,15 +15,17 @@
   --border: rgba(237, 227, 208, 0.14);
   --text: #EFE6D6;
   --muted: #A99E8B;
-  --faint: #766D5E;
+  --faint: #918671;
   --accent: #D46743;
+  --accent-strong: #A54321;
+  --accent-boundary: #C7512F;
   --accent-contrast: #140D08;
   --accent-soft: rgba(212, 103, 67, 0.16);
   --logic: #4F8F85;
   --design: #C7512F;
-  --selection-border: #D46743;
-  --selection-ring: #D46743;
-  --edge: #6F6452;
+  --selection-border: var(--accent-boundary);
+  --selection-ring: var(--accent-boundary);
+  --edge: #776B58;
   --edge-label: #A1937C;
   --edge-lit: #D9A04C;
   --node-bg: #EFE5D3;
@@ -31,14 +33,14 @@
   --node-muted: #5E5445;
   --node-kicker: #7D4A35;
   --node-border: rgba(27, 23, 17, 0.22);
-  --node-hover-border: var(--accent);
+  --node-hover-border: var(--accent-boundary);
   --node-radius: 0px;
   --node-shadow: 4px 4px 0 rgba(0, 0, 0, 0.45);
   --node-selected-bg: #FBF3E3;
-  --node-selected-shadow: 0 0 0 2px #D46743, 6px 6px 0 rgba(212, 103, 67, 0.72);
+  --node-selected-shadow: 0 0 0 2px var(--accent-boundary), 6px 6px 0 rgba(199, 81, 47, 0.72);
   --node-title-font: var(--font-ui);
-  --node-title-weight: 700;
-  --node-title-tracking: -0.02em;
+  --node-title-weight: 400;
+  --node-title-tracking: -0.015em;
   --inspector-bg: #F1E8D7;
   --inspector-text: #1B1711;
   --inspector-muted: #625747;
@@ -74,26 +76,28 @@
   --border: rgba(27, 23, 17, 0.2);
   --text: #1B1711;
   --muted: #625747;
-  --faint: #8A7E6A;
-  --accent: #A53D20;
+  --faint: #665A48;
+  --accent: #94351B;
+  --accent-strong: #94351B;
+  --accent-boundary: #94351B;
   --accent-contrast: #FFF7EA;
-  --accent-soft: rgba(165, 61, 32, 0.16);
+  --accent-soft: rgba(148, 53, 27, 0.16);
   --logic: #2F6A61;
-  --design: #A53D20;
-  --selection-border: #A53D20;
-  --selection-ring: #A53D20;
-  --edge: #91836E;
+  --design: #94351B;
+  --selection-border: var(--accent-boundary);
+  --selection-ring: var(--accent-boundary);
+  --edge: #8B7D68;
   --edge-label: #6A5F4D;
-  --edge-lit: #A53D20;
+  --edge-lit: #94351B;
   --node-bg: #FFFBF2;
   --node-text: #1B1711;
   --node-muted: #5E5445;
   --node-kicker: #7D4A35;
   --node-border: rgba(27, 23, 17, 0.24);
-  --node-hover-border: var(--accent);
+  --node-hover-border: var(--accent-boundary);
   --node-shadow: 4px 4px 0 rgba(27, 23, 17, 0.22);
   --node-selected-bg: #FFFDF6;
-  --node-selected-shadow: 0 0 0 2px #A53D20, 6px 6px 0 rgba(165, 61, 32, 0.7);
+  --node-selected-shadow: 0 0 0 2px var(--accent-boundary), 6px 6px 0 rgba(148, 53, 27, 0.7);
   --inspector-bg: #F8F1E2;
   --inspector-text: #1B1711;
   --inspector-muted: #625747;
@@ -120,8 +124,8 @@
   font-family: var(--font-display);
   font-size: clamp(3.2rem, 8.4vw, 7.4rem);
   font-weight: 400;
-  line-height: 0.82;
-  letter-spacing: -0.055em;
+  line-height: 0.88;
+  letter-spacing: -0.035em;
   text-transform: uppercase;
 }
 
@@ -146,9 +150,9 @@
 
 .theme-cairn .brand-name {
   font-family: var(--font-display);
-  font-size: 0.99rem;
+  font-size: 1.02rem;
   font-weight: 400;
-  letter-spacing: 0.005em;
+  letter-spacing: 0.01em;
   text-transform: uppercase;
 }
 
@@ -323,10 +327,10 @@
 
 .layout-cairn .node h3 {
   font-family: var(--font-ui);
-  font-size: clamp(10px, 1.3cqw, 16px);
-  font-weight: 700;
-  line-height: 1.06;
-  letter-spacing: -0.025em;
+  font-size: clamp(10px, 1.32cqw, 16px);
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
 }
 
 .layout-cairn .node--hub h3 {
@@ -358,9 +362,9 @@
 
 .layout-cairn .inspector-head h2 {
   font-family: var(--font-ui);
-  font-size: 1.38rem;
-  font-weight: 700;
-  letter-spacing: -0.03em;
+  font-size: 1.42rem;
+  font-weight: 400;
+  letter-spacing: -0.02em;
 }
 
 .layout-cairn .inspector-tags {
@@ -434,14 +438,33 @@
 .layout-cairn .note-preview h1 {
   font-family: var(--font-ui);
   font-size: 1.48rem;
-  font-weight: 700;
-  letter-spacing: -0.03em;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+
+.layout-cairn .note-preview a {
+  color: var(--accent-strong);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.layout-cairn .note-preview strong {
+  color: var(--inspector-text);
+  font-weight: 400;
+  text-decoration: underline;
+  text-decoration-color: var(--accent-boundary);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
 }
 
 .layout-cairn .note-preview blockquote {
-  border-left: 3px solid var(--accent);
+  border-left: 3px solid var(--accent-boundary);
   border-radius: 0;
   background: var(--inspector-field);
+}
+
+.layout-cairn :focus-visible {
+  outline-color: var(--accent-boundary);
 }
 
 .layout-cairn .inspector-foot {
