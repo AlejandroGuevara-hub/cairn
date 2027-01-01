@@ -1,0 +1,425 @@
+/* Propuesta 02 · Topografía — cartografía técnica, pizarra y verde señal */
+
+.theme-topografia {
+  --font-display: "Space Grotesk", "Segoe UI", sans-serif;
+  --font-ui: "IBM Plex Sans", "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", "Cascadia Mono", monospace;
+  --page-bg: #0B0F11;
+  --app-bg: #10161A;
+  --chrome: #141C21;
+  --canvas: #0D1418;
+  --surface: #182127;
+  --surface-2: #1F2C34;
+  --panel: #121A1F;
+  --border: #28363E;
+  --text: #E6EEF1;
+  --muted: #90A5AE;
+  --faint: #5F727B;
+  --accent: #E08A56;
+  --accent-contrast: #17100B;
+  --accent-soft: rgba(224, 138, 86, 0.16);
+  --logic: #5CC8B0;
+  --design: #E08A56;
+  --selection-border: #5CC8B0;
+  --selection-ring: #5CC8B0;
+  --edge: #3D545E;
+  --edge-label: #7F98A2;
+  --edge-lit: #5CC8B0;
+  --node-bg: #162127;
+  --node-text: #E6EEF1;
+  --node-muted: #8FA5AE;
+  --node-kicker: #7F98A2;
+  --node-border: #2B3B44;
+  --node-hover-border: #5CC8B0;
+  --node-radius: 7px;
+  --node-shadow: 0 14px 28px rgba(0, 0, 0, 0.34);
+  --node-selected-bg: #1B2930;
+  --node-selected-shadow: 0 0 0 1px #5CC8B0, 0 0 0 4px rgba(92, 200, 176, 0.12), 0 16px 32px rgba(0, 0, 0, 0.38);
+  --node-title-font: var(--font-display);
+  --node-title-weight: 600;
+  --node-title-tracking: -0.02em;
+  --inspector-bg: #121A1F;
+  --inspector-text: #E6EEF1;
+  --inspector-muted: #90A5AE;
+  --inspector-border: #28363E;
+  --inspector-field: #0D1418;
+  --inspector-title-font: var(--font-display);
+  --chip-bg: rgba(16, 23, 27, 0.88);
+  --radius: 12px;
+  --shadow: 0 34px 80px rgba(0, 0, 0, 0.5);
+  --dim-opacity: 0.16;
+  --edge-dim-opacity: 0.12;
+  --canvas-pattern:
+    linear-gradient(rgba(144, 165, 174, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(144, 165, 174, 0.055) 1px, transparent 1px),
+    linear-gradient(rgba(144, 165, 174, 0.026) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(144, 165, 174, 0.026) 1px, transparent 1px),
+    radial-gradient(circle at 76% 18%, rgba(92, 200, 176, 0.07), transparent 40%);
+  --canvas-pattern-size: 64px 64px, 64px 64px, 16px 16px, 16px 16px, auto;
+  --canvas-pattern-position: -1px -1px, -1px -1px, -1px -1px, -1px -1px, center;
+  --canvas-vignette: rgba(3, 8, 10, 0.5);
+
+  background:
+    linear-gradient(180deg, rgba(92, 200, 176, 0.055), transparent 260px),
+    var(--page-bg);
+}
+
+.theme-topografia[data-theme="light"] {
+  --page-bg: #D9E1E1;
+  --app-bg: #EDF2F1;
+  --chrome: #E4EBEA;
+  --canvas: #E6EDEC;
+  --surface: #F7FAF9;
+  --surface-2: #DCE5E4;
+  --panel: #EEF3F2;
+  --border: #C1CECD;
+  --text: #142126;
+  --muted: #55676E;
+  --faint: #7D8E94;
+  --accent: #B05225;
+  --accent-contrast: #FFF8F2;
+  --accent-soft: rgba(176, 82, 37, 0.16);
+  --logic: #147F6E;
+  --design: #B05225;
+  --edge: #8DA2A7;
+  --edge-label: #56696F;
+  --edge-lit: #147F6E;
+  --node-bg: #FBFCFB;
+  --node-text: #142126;
+  --node-muted: #5D6F75;
+  --node-kicker: #66797F;
+  --node-border: #C5D0CF;
+  --node-shadow: 0 14px 28px rgba(48, 68, 74, 0.12);
+  --node-selected-bg: #FFFFFF;
+  --node-selected-shadow: 0 0 0 1px #147F6E, 0 0 0 4px rgba(20, 127, 110, 0.12), 0 16px 32px rgba(48, 68, 74, 0.16);
+  --inspector-bg: #EEF3F2;
+  --inspector-text: #142126;
+  --inspector-muted: #55676E;
+  --inspector-border: #C1CECD;
+  --inspector-field: #E3EAE9;
+  --chip-bg: rgba(247, 250, 249, 0.9);
+  --shadow: 0 34px 80px rgba(48, 68, 74, 0.2);
+  --canvas-pattern:
+    linear-gradient(rgba(20, 33, 38, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 33, 38, 0.07) 1px, transparent 1px),
+    linear-gradient(rgba(20, 33, 38, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(20, 33, 38, 0.03) 1px, transparent 1px),
+    radial-gradient(circle at 76% 18%, rgba(20, 127, 110, 0.08), transparent 40%);
+  --canvas-vignette: rgba(92, 111, 115, 0.18);
+
+  background:
+    linear-gradient(180deg, rgba(20, 127, 110, 0.06), transparent 260px),
+    var(--page-bg);
+}
+
+.theme-topografia .proposal-nav {
+  border-bottom-color: var(--border);
+}
+
+.theme-topografia .intro h1 {
+  font-weight: 700;
+  letter-spacing: -0.055em;
+}
+
+.theme-topografia .eyebrow {
+  color: var(--accent);
+}
+
+.theme-topografia .eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 22px;
+  height: 1px;
+  margin-right: 9px;
+  vertical-align: middle;
+  background: var(--accent);
+}
+
+.theme-topografia .app-window {
+  border-color: var(--border);
+}
+
+.theme-topografia .app-topbar {
+  height: 52px;
+  border-bottom-color: var(--border);
+}
+
+.theme-topografia .brand-name {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.theme-topografia .brand-mark {
+  color: var(--accent);
+}
+
+.theme-topografia .topbar-sep {
+  height: 18px;
+}
+
+.theme-topografia .topbar-chip {
+  border-radius: 4px;
+  color: var(--logic);
+  letter-spacing: 0.1em;
+}
+
+.theme-topografia .topbar-action {
+  border-radius: 5px;
+  background: transparent;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  padding: 6px 10px;
+}
+
+.theme-topografia .topbar-action span {
+  color: var(--accent);
+}
+
+.theme-topografia .avatar {
+  border-radius: 5px;
+  font-size: 0.62rem;
+}
+
+/* Estructura fija: panel de capas técnico, lienzo con retícula, inspector lateral */
+
+.layout-topografia .app-body {
+  grid-template-columns: 224px minmax(0, 1fr) 344px;
+  grid-template-areas: "layers canvas inspector";
+}
+
+.layout-topografia .layers {
+  gap: 14px;
+  padding: 18px 0 16px;
+  border-right: 1px solid var(--border);
+  background: var(--panel);
+}
+
+.layout-topografia .layers-head {
+  padding: 0 18px 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.layout-topografia .layers-title {
+  color: var(--muted);
+  letter-spacing: 0.16em;
+}
+
+.layout-topografia .layers-count {
+  color: var(--logic);
+}
+
+.layout-topografia .layer-list {
+  gap: 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.layout-topografia .layer-btn {
+  gap: 10px;
+  padding: 11px 16px 11px 18px;
+  border: 0;
+  border-left: 2px solid transparent;
+  border-radius: 0;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.015em;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.layout-topografia .layer-btn:hover {
+  background: var(--surface);
+}
+
+.layout-topografia .layer-btn.is-active {
+  border-left-color: var(--logic);
+  border-radius: 0;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.layout-topografia .layer-btn.is-active .layer-index {
+  color: var(--logic);
+}
+
+.layout-topografia .layer-index {
+  width: 1.7em;
+  color: var(--faint);
+  font-size: 0.58rem;
+}
+
+.layout-topografia .layer-count {
+  color: var(--faint);
+  font-size: 0.56rem;
+}
+
+.layout-topografia .layers-foot {
+  margin-top: auto;
+  padding: 14px 18px 0;
+  border-top: 0;
+}
+
+.layout-topografia .layers-foot-title {
+  letter-spacing: 0.16em;
+}
+
+.layout-topografia .rest-switch {
+  border-radius: 5px;
+}
+
+.layout-topografia .rest-switch button {
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+}
+
+.layout-topografia .canvas-meta {
+  top: 16px;
+  left: 16px;
+}
+
+.layout-topografia .canvas-label {
+  border-radius: 4px;
+  color: var(--logic);
+  letter-spacing: 0.1em;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.layout-topografia .canvas-hint {
+  color: var(--faint);
+}
+
+.layout-topografia .canvas-zoom {
+  top: 16px;
+  right: 16px;
+  border-radius: 4px;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.layout-topografia .zoom-btn {
+  border-radius: 3px;
+}
+
+.layout-topografia .graph-host {
+  inset: 54px 18px 22px;
+}
+
+.layout-topografia .graph {
+  --edge-width: 1.4;
+}
+
+.layout-topografia .node {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.025), transparent 55%),
+    var(--node-bg);
+  border-width: 1px;
+}
+
+.theme-topografia[data-theme="light"] .layout-topografia .node {
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.7), transparent 60%),
+    var(--node-bg);
+}
+
+.layout-topografia .node.is-selected::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 3px;
+  background: var(--logic);
+}
+
+.layout-topografia .node-kicker {
+  letter-spacing: 0.13em;
+}
+
+.layout-topografia .node h3 {
+  letter-spacing: -0.025em;
+}
+
+.layout-topografia .edge {
+  stroke-width: 1.4;
+}
+
+.layout-topografia .edge-label {
+  font-size: 9px;
+  letter-spacing: 0.02em;
+}
+
+.layout-topografia .inspector {
+  border-top: 2px solid var(--accent);
+}
+
+.layout-topografia .inspector-head {
+  padding: 18px 20px 11px;
+}
+
+.layout-topografia .inspector-head h2 {
+  font-size: 1.34rem;
+  letter-spacing: -0.035em;
+}
+
+.layout-topografia .inspector-tags {
+  padding: 0 20px 13px;
+}
+
+.layout-topografia .tag {
+  border-radius: 3px;
+  padding: 4px 6px;
+  font-size: 0.6rem;
+}
+
+.layout-topografia .inspector-tabs {
+  gap: 18px;
+  padding: 0 20px;
+}
+
+.layout-topografia .inspector-tab {
+  padding: 9px 0 10px;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.layout-topografia .inspector-panel {
+  padding: 15px 20px;
+}
+
+.layout-topografia .note-editor {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  line-height: 1.7;
+}
+
+.layout-topografia .inspector-foot {
+  font-size: 0.56rem;
+  letter-spacing: 0.04em;
+}
+
+.layout-topografia .app-status {
+  border-top-color: var(--border);
+  background: var(--chrome);
+}
+
+.layout-topografia .status-dot {
+  background: var(--logic);
+}
+
+.layout-topografia .app-status .status-right {
+  color: var(--faint);
+}
+
+@media (max-width: 1100px) {
+  .layout-topografia .app-body {
+    grid-template-columns: 190px minmax(0, 1fr) 304px;
+  }
+
+  .layout-topografia .canvas-hint {
+    display: none;
+  }
+}
