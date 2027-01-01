@@ -1,0 +1,487 @@
+/* Propuesta 03 · Marea — océano nocturno, aurora y vidrio */
+
+.theme-marea {
+  --font-display: "Syne", "Segoe UI", sans-serif;
+  --font-ui: "Manrope", "Segoe UI", sans-serif;
+  --font-mono: "Azeret Mono", "Cascadia Mono", monospace;
+  --page-bg: #060F1C;
+  --app-bg: #091627;
+  --chrome: rgba(10, 23, 42, 0.86);
+  --canvas: #071323;
+  --surface: rgba(20, 45, 78, 0.56);
+  --surface-2: rgba(30, 64, 104, 0.68);
+  --panel: rgba(9, 23, 42, 0.72);
+  --border: rgba(139, 190, 230, 0.17);
+  --text: #E8F2FA;
+  --muted: #8EA9BF;
+  --faint: #5F7C96;
+  --accent: #58D6C2;
+  --accent-contrast: #04201D;
+  --accent-soft: rgba(88, 214, 194, 0.16);
+  --logic: #58D6C2;
+  --design: #FF8A7A;
+  --selection-border: #58D6C2;
+  --selection-ring: rgba(88, 214, 194, 0.35);
+  --edge: #49749B;
+  --edge-label: #7EA3C2;
+  --edge-lit: #58D6C2;
+  --node-bg: rgba(14, 38, 66, 0.78);
+  --node-text: #E8F2FA;
+  --node-muted: #92AEC5;
+  --node-kicker: #7EA3C2;
+  --node-border: rgba(139, 190, 230, 0.22);
+  --node-hover-border: rgba(88, 214, 194, 0.7);
+  --node-radius: 18px;
+  --node-shadow: 0 18px 40px rgba(0, 8, 20, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --node-selected-bg: rgba(18, 50, 82, 0.9);
+  --node-selected-shadow: 0 0 0 1px #58D6C2, 0 0 0 5px rgba(88, 214, 194, 0.12), 0 24px 48px rgba(0, 8, 20, 0.5);
+  --node-title-font: var(--font-ui);
+  --node-title-weight: 600;
+  --node-title-tracking: -0.015em;
+  --inspector-bg: rgba(8, 24, 44, 0.82);
+  --inspector-text: #E8F2FA;
+  --inspector-muted: #8EA9BF;
+  --inspector-border: rgba(139, 190, 230, 0.18);
+  --inspector-field: rgba(255, 255, 255, 0.055);
+  --inspector-title-font: var(--font-display);
+  --chip-bg: rgba(10, 27, 48, 0.7);
+  --layers-bg: rgba(10, 27, 48, 0.78);
+  --radius: 28px;
+  --shadow: 0 40px 110px rgba(0, 5, 15, 0.62);
+  --dim-opacity: 0.16;
+  --edge-dim-opacity: 0.12;
+  --canvas-pattern:
+    radial-gradient(ellipse at 74% 8%, rgba(88, 214, 194, 0.24), transparent 42%),
+    radial-gradient(ellipse at 20% 92%, rgba(141, 123, 255, 0.32), transparent 48%),
+    radial-gradient(ellipse at 94% 84%, rgba(255, 138, 122, 0.17), transparent 36%),
+    radial-gradient(circle at 48% 44%, rgba(31, 90, 140, 0.2), transparent 56%);
+  --canvas-pattern-size: auto;
+  --canvas-vignette: rgba(2, 8, 18, 0.55);
+
+  background:
+    radial-gradient(ellipse at 88% -6%, rgba(88, 214, 194, 0.1), transparent 36%),
+    radial-gradient(ellipse at 4% 104%, rgba(141, 123, 255, 0.12), transparent 40%),
+    var(--page-bg);
+}
+
+.theme-marea[data-theme="light"] {
+  --page-bg: #D6E5EC;
+  --app-bg: #E6F0F4;
+  --chrome: rgba(240, 247, 250, 0.88);
+  --canvas: #DCEAF0;
+  --surface: rgba(255, 255, 255, 0.62);
+  --surface-2: rgba(255, 255, 255, 0.9);
+  --panel: rgba(240, 247, 250, 0.78);
+  --border: rgba(23, 66, 91, 0.15);
+  --text: #102739;
+  --muted: #4F6D82;
+  --faint: #7A93A4;
+  --accent: #0C857A;
+  --accent-contrast: #FFFFFF;
+  --accent-soft: rgba(12, 133, 122, 0.16);
+  --logic: #0C857A;
+  --design: #C65848;
+  --edge: #7FA3B8;
+  --edge-label: #4F6D82;
+  --edge-lit: #0C857A;
+  --node-bg: rgba(255, 255, 255, 0.72);
+  --node-text: #102739;
+  --node-muted: #567386;
+  --node-kicker: #5D7A8E;
+  --node-border: rgba(23, 66, 91, 0.18);
+  --node-hover-border: rgba(12, 133, 122, 0.6);
+  --node-shadow: 0 18px 40px rgba(40, 85, 110, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  --node-selected-bg: rgba(255, 255, 255, 0.94);
+  --node-selected-shadow: 0 0 0 1px #0C857A, 0 0 0 5px rgba(12, 133, 122, 0.12), 0 24px 48px rgba(40, 85, 110, 0.22);
+  --inspector-bg: rgba(243, 250, 252, 0.84);
+  --inspector-text: #102739;
+  --inspector-muted: #4F6D82;
+  --inspector-border: rgba(23, 66, 91, 0.16);
+  --inspector-field: rgba(16, 39, 57, 0.05);
+  --chip-bg: rgba(243, 250, 252, 0.74);
+  --layers-bg: rgba(243, 250, 252, 0.84);
+  --shadow: 0 40px 110px rgba(50, 90, 115, 0.22);
+  --canvas-pattern:
+    radial-gradient(ellipse at 74% 8%, rgba(88, 214, 194, 0.32), transparent 44%),
+    radial-gradient(ellipse at 20% 92%, rgba(141, 123, 255, 0.2), transparent 48%),
+    radial-gradient(ellipse at 94% 84%, rgba(255, 138, 122, 0.18), transparent 36%),
+    radial-gradient(circle at 48% 44%, rgba(80, 150, 190, 0.16), transparent 56%);
+  --canvas-vignette: rgba(80, 115, 135, 0.16);
+
+  background:
+    radial-gradient(ellipse at 88% -6%, rgba(88, 214, 194, 0.2), transparent 38%),
+    radial-gradient(ellipse at 4% 104%, rgba(141, 123, 255, 0.16), transparent 40%),
+    var(--page-bg);
+}
+
+.theme-marea .proposal-nav {
+  border-bottom-color: var(--border);
+}
+
+.theme-marea .intro h1 {
+  font-weight: 800;
+  letter-spacing: -0.065em;
+}
+
+.theme-marea .eyebrow {
+  color: var(--accent);
+  letter-spacing: 0.18em;
+}
+
+.theme-marea .app-window {
+  border-color: var(--border);
+}
+
+.theme-marea .app-topbar {
+  height: 56px;
+  background: var(--chrome);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+.theme-marea .brand-name {
+  font-family: var(--font-display);
+  font-size: 1.16rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.theme-marea .brand-mark {
+  color: var(--accent);
+  filter: drop-shadow(0 0 10px rgba(88, 214, 194, 0.4));
+}
+
+.theme-marea[data-theme="light"] .brand-mark {
+  filter: drop-shadow(0 0 10px rgba(12, 133, 122, 0.2));
+}
+
+.theme-marea .topbar-chip {
+  color: var(--accent);
+  border-color: var(--border);
+  background: rgba(88, 214, 194, 0.07);
+}
+
+.theme-marea[data-theme="light"] .topbar-chip {
+  background: rgba(12, 133, 122, 0.07);
+}
+
+.theme-marea .topbar-action {
+  border-color: var(--border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.055);
+}
+
+.theme-marea[data-theme="light"] .topbar-action {
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.theme-marea .avatar {
+  border-color: var(--border);
+  background: linear-gradient(135deg, rgba(88, 214, 194, 0.28), rgba(255, 138, 122, 0.24));
+}
+
+/* Estructura: lienzo a sangre, dock inferior e inspector de vidrio */
+
+.layout-marea .app-body {
+  display: block;
+  height: 680px;
+}
+
+.layout-marea .canvas-wrap {
+  position: absolute;
+  inset: 0;
+}
+
+.layout-marea .layers {
+  position: absolute;
+  bottom: 24px;
+  left: 50%;
+  z-index: 10;
+  flex-direction: row;
+  align-items: center;
+  gap: 4px;
+  width: auto;
+  max-width: calc(100% - 420px);
+  height: 52px;
+  padding: 6px 8px;
+  transform: translateX(-50%);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--layers-bg);
+  box-shadow: 0 18px 44px rgba(0, 8, 22, 0.34);
+  -webkit-backdrop-filter: blur(22px);
+  backdrop-filter: blur(22px);
+}
+
+.layout-marea .layers-head,
+.layout-marea .layers-foot-title,
+.layout-marea .layer-index,
+.layout-marea .layer-count {
+  display: none;
+}
+
+.layout-marea .layer-list {
+  flex-direction: row;
+  gap: 4px;
+}
+
+.layout-marea .layer-btn {
+  width: auto;
+  gap: 7px;
+  padding: 9px 14px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 500;
+}
+
+.layout-marea .layer-btn:hover {
+  background: var(--surface);
+}
+
+.layout-marea .layer-btn.is-active {
+  border-color: transparent;
+  background: var(--accent);
+  color: var(--accent-contrast);
+  box-shadow: 0 8px 22px rgba(88, 214, 194, 0.24);
+}
+
+.theme-marea[data-theme="light"] .layout-marea .layer-btn.is-active {
+  box-shadow: 0 8px 22px rgba(12, 133, 122, 0.2);
+}
+
+.layout-marea .layer-btn.is-active .layer-dot {
+  box-shadow: 0 0 0 1.5px rgba(4, 32, 29, 0.35);
+}
+
+.theme-marea[data-theme="light"] .layout-marea .layer-btn.is-active .layer-dot {
+  box-shadow: 0 0 0 1.5px rgba(255, 255, 255, 0.7);
+}
+
+.layout-marea .layers-foot {
+  flex-direction: row;
+  align-items: center;
+  margin: 0 0 0 4px;
+  padding: 0 0 0 8px;
+  border-top: 0;
+  border-left: 1px solid var(--border);
+}
+
+.layout-marea .rest-switch {
+  border-color: transparent;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.theme-marea[data-theme="light"] .layout-marea .rest-switch {
+  background: rgba(16, 39, 57, 0.06);
+}
+
+.layout-marea .rest-switch button {
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 0.66rem;
+}
+
+.layout-marea .canvas-meta {
+  top: 26px;
+  left: 26px;
+}
+
+.layout-marea .canvas-label {
+  color: var(--accent);
+  background: var(--chip-bg);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.layout-marea .canvas-hint {
+  color: var(--muted);
+  opacity: 0.85;
+}
+
+.layout-marea .canvas-zoom {
+  top: 26px;
+  right: 380px;
+  padding: 4px 6px;
+  border-radius: 999px;
+  background: var(--chip-bg);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.layout-marea .zoom-btn {
+  border-radius: 50%;
+}
+
+.layout-marea .graph-host {
+  inset: 76px 380px 112px 26px;
+}
+
+/* Nodos de vidrio */
+
+.layout-marea .node {
+  border-radius: 18px;
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.06), transparent 46%),
+    var(--node-bg);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+
+.theme-marea[data-theme="light"] .layout-marea .node {
+  background:
+    linear-gradient(155deg, rgba(255, 255, 255, 0.72), transparent 52%),
+    var(--node-bg);
+}
+
+.layout-marea .node.is-selected {
+  background:
+    linear-gradient(155deg, rgba(88, 214, 194, 0.15), transparent 54%),
+    var(--node-selected-bg);
+}
+
+.theme-marea[data-theme="light"] .layout-marea .node.is-selected {
+  background:
+    linear-gradient(155deg, rgba(88, 214, 194, 0.15), transparent 54%),
+    var(--node-selected-bg);
+}
+
+.layout-marea .node.is-selected::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 22%;
+  left: 22%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent), transparent);
+}
+
+.layout-marea .node--hub h3 {
+  font-family: var(--font-display);
+  font-size: clamp(11px, 1.36cqw, 17px);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.layout-marea .node-kicker {
+  letter-spacing: 0.13em;
+}
+
+.layout-marea .edge {
+  stroke-width: 1.6;
+}
+
+.layout-marea .edge-label {
+  letter-spacing: 0.05em;
+}
+
+/* Inspector de vidrio */
+
+.layout-marea .inspector {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  bottom: 22px;
+  z-index: 9;
+  width: 336px;
+  overflow: hidden;
+  border: 1px solid var(--inspector-border);
+  border-radius: 26px;
+  background: var(--inspector-bg);
+  box-shadow: 0 24px 60px rgba(0, 8, 22, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  -webkit-backdrop-filter: blur(24px);
+  backdrop-filter: blur(24px);
+}
+
+.layout-marea .inspector-head {
+  padding: 22px 22px 10px;
+}
+
+.layout-marea .inspector-head h2 {
+  font-family: var(--font-display);
+  font-size: 1.36rem;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.layout-marea .inspector-tags {
+  padding: 0 22px 14px;
+}
+
+.layout-marea .tag {
+  border-radius: 999px;
+  padding: 5px 9px;
+  background: rgba(88, 214, 194, 0.08);
+}
+
+.theme-marea[data-theme="light"] .layout-marea .tag {
+  background: rgba(12, 133, 122, 0.06);
+}
+
+.layout-marea .inspector-tabs {
+  padding: 0 22px;
+}
+
+.layout-marea .inspector-tab {
+  font-weight: 600;
+}
+
+.layout-marea .inspector-panel {
+  padding: 16px 22px;
+}
+
+.layout-marea .note-editor {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  line-height: 1.72;
+}
+
+.layout-marea .inspector-foot {
+  padding: 11px 22px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.theme-marea[data-theme="light"] .layout-marea .inspector-foot {
+  background: rgba(16, 39, 57, 0.03);
+}
+
+.layout-marea .app-status {
+  height: 32px;
+  background: var(--chrome);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+}
+
+.layout-marea .status-dot {
+  background: var(--accent);
+}
+
+.layout-marea .app-status .status-right {
+  color: var(--faint);
+}
+
+@media (max-width: 1100px) {
+  .layout-marea .graph-host {
+    inset: 76px 322px 108px 20px;
+  }
+
+  .layout-marea .layers {
+    max-width: calc(100% - 360px);
+  }
+
+  .layout-marea .inspector {
+    top: 18px;
+    right: 18px;
+    bottom: 18px;
+    width: 288px;
+  }
+
+  .layout-marea .canvas-zoom {
+    top: 68px;
+    right: 20px;
+  }
+
+  .layout-marea .canvas-hint {
+    display: none;
+  }
+}
