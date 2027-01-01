@@ -16,7 +16,7 @@ Cada fase se ejecuta en orden, con varios commits atómicos en español y push a
 | Fase | Objetivo | Estado | Tag |
 |---|---|---|---|
 | 0 | Baúl de Obsidian con la documentación normativa | Completada (2026-12-30) | `fase-0-baul` |
-| 1 | Identidad visual de Cairn | En curso: propuestas entregadas (2027-01-01), pendiente elección | `fase-1-identidad` |
+| 1 | Identidad visual de Cairn | En curso: base Menhir elegida, dirección en revisión (2027-01-01) | `fase-1-identidad` |
 | 2 | Esqueleto navegable en Tauri 2 | Pendiente | `fase-2-esqueleto` |
 | 3 | MVP funcional en Windows | Pendiente | `fase-3-mvp` |
 | Post-MVP | Capas, medios, búsqueda, exportación, Android, colaboración | Documentado, sin fechas | — |
@@ -31,7 +31,7 @@ Cada fase se ejecuta en orden, con varios commits atómicos en español y push a
 
 **Objetivo:** definir la marca Cairn y el lenguaje visual del tablero antes de escribir la aplicación.
 
-**Estado (2027-01-01):** entregadas cinco propuestas visuales interactivas (Hito, Topografía, Marea, Grabado y Menhir) en la [galería comparativa](../02_Identidad/propuestas/index.html), con [nota de entrega](../02_Identidad/propuestas/README.md). Son propuestas no normativas; falta la elección del usuario.
+**Estado (2027-01-01):** entregadas cinco propuestas visuales interactivas (Hito, Topografía, Marea, Grabado y Menhir) en la [galería comparativa](../02_Identidad/propuestas/index.html), con [nota de entrega](../02_Identidad/propuestas/README.md). El usuario eligió **Menhir** como base; la [dirección en revisión](../02_Identidad/direccion-elegida/index.html) aplica paleta y fondo de Grabado, capas flotantes de Hito y retira adornos de puntos y cuadritos. Son propuestas no normativas; falta la confirmación visual.
 
 - Concepto de marca y cinco direcciones visuales; el usuario elige una base y posibles mezclas.
 - Logo y símbolo SVG, versiones y favicon.

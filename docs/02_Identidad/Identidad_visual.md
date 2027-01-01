@@ -37,11 +37,15 @@ Hay cinco direcciones visuales interactivas para comparar: **Hito**, **Topograf�
 - [Abrir la galería comparativa](propuestas/index.html)
 - [Leer la entrega y la tabla comparativa](propuestas/README.md)
 
-**Son propuestas no normativas.** La identidad sigue pendiente hasta que el usuario elija una dirección base y las piezas que quiera mezclar. Después se fijarán tokens, logo y assets definitivos.
+**Son propuestas no normativas.** La identidad sigue pendiente hasta que el usuario apruebe la dirección y las piezas que quiera mezclar. Después se fijarán tokens, logo y assets definitivos.
+
+### Dirección base elegida: Menhir (en revisión)
+
+El usuario eligió **Menhir** como base. La [dirección en revisión](direccion-elegida/index.html) combina la estructura y tipografía de Menhir con la paleta y el fondo de Grabado, el selector de capas flotante de Hito y sin adornos de puntos o cuadritos. Está pendiente de confirmación visual; ver [nota de la dirección](direccion-elegida/README.md).
 
 ## Preguntas abiertas
 
-- ¿Qué dirección o mezcla elige el usuario como base? ¿Qué toma de cada propuesta?
+- ¿La dirección en revisión (Menhir + Grabado + capas de Hito) va en la dirección correcta? ¿Qué ajustar?
 - ¿Qué elementos concretos de Orca quiere tomar el usuario? La referencia se indicó, pero falta precisar cuáles.
 - ¿Se busca un símbolo abstracto de piedras apiladas, una marca tipográfica o ambos?
 - ¿Qué acento cromático debe acompañar al tema oscuro?

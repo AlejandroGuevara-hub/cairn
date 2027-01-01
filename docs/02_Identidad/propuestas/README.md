@@ -11,6 +11,10 @@ actualizado: 2027-01-01
 
 Cinco direcciones visuales para Cairn, creadas para que el usuario compare y elija una base antes de fijar tokens, assets o código. **Ninguna es normativa todavía**: hasta que haya una dirección aprobada, [Identidad visual](../Identidad_visual.md) sigue pendiente.
 
+## Dirección en revisión
+
+El usuario eligió **Menhir** como base. La [dirección en revisión](../direccion-elegida/index.html) cruza la estructura y tipografía de Menhir con la paleta y el fondo de Grabado, el selector de capas flotante de Hito y elimina los adornos de puntos y cuadritos. Está pendiente de confirmación visual; las cinco propuestas originales se conservan para comparar.
+
 ## Cómo abrirlas
 
 - Galería comparativa: [index.html](index.html) (abrir con el navegador; las miniaturas son las propuestas reales).

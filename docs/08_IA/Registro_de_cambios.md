@@ -39,10 +39,11 @@ Bitácora cronológica de los cambios relevantes del proyecto. No sustituye al h
 | 2027-01-01 | 1 | Cinco direcciones visuales: Hito, Topografía, Marea, Grabado y Menhir | Commits `3dfbb0b`, `9136d84`, `13056a8`, `4ce0763`, `2db2442` |
 | 2027-01-01 | 1 | Galería comparativa y nota de entrega de propuestas | `docs/02_Identidad/propuestas/index.html`, `README.md`, `assets/gallery.css`, `assets/gallery.js` |
 | 2027-01-01 | 1 | Identidad, estado, roadmap y portada actualizados; propuestas abiertas a elección del usuario | `docs/02_Identidad/Identidad_visual.md`, `docs/00_Inicio/Estado_del_proyecto.md`, `docs/06_Roadmap/Roadmap.md`, `README.md` |
+| 2027-01-01 | 1 | El usuario elige Menhir como base; dirección en revisión con paleta y fondo de Grabado, capas flotantes de Hito y sin adornos de puntos o cuadritos | `docs/02_Identidad/direccion-elegida/`, `docs/02_Identidad/propuestas/index.html` |
 
 ## Próximas entradas
 
-- **Fase 1:** elección del usuario, tokens y assets definitivos, style tile y cierre con tag `fase-1-identidad`.
+- **Fase 1:** confirmación visual de la dirección en revisión, tokens y assets definitivos, style tile y cierre con tag `fase-1-identidad`.
 - **Fase 2:** instalación de Rust y Build Tools, esqueleto Tauri, tema, biblioteca de proyectos y viewport.
 - **Fase 3:** MVP funcional y criterios de aceptación.
 - **Post-MVP:** una entrada por bloque implementado.

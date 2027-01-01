@@ -18,7 +18,8 @@ Entregado para revisión el 2027-01-01:
 - Cinco direcciones visuales interactivas: Hito, Topografía, Marea, Grabado y Menhir, con tema oscuro y claro.
 - Mock común del tablero: 8 nodos, 9 conexiones, capas, inspector, edición Markdown y vista previa.
 - [Galería comparativa](../02_Identidad/propuestas/index.html) y [nota de entrega](../02_Identidad/propuestas/README.md).
-- Las propuestas no son normativas. Falta la elección del usuario para fijar la dirección base, el logo definitivo, los tokens y el style tile.
+- El usuario eligió **Menhir** como base. La [dirección en revisión](../02_Identidad/direccion-elegida/index.html) aplica paleta y fondo de Grabado, selector de capas flotante de Hito y retira adornos de puntos y cuadritos.
+- Las propuestas no son normativas. Falta la confirmación visual de la dirección en revisión para fijar el logo definitivo, los tokens y el style tile.
 
 ## Fase 0 — Baúl de Obsidian (completada el 2026-12-30)
 
@@ -47,7 +48,7 @@ Comprobado en el entorno de desarrollo (2026-12-30):
 
 Las preguntas concretas viven en la sección “Preguntas abiertas” de cada nota. Resumen de las que afectan a las próximas fases:
 
-- **Identidad:** elegir dirección base entre las cinco propuestas y decidir mezclas, fuentes y paleta definitiva (Fase 1).
+- **Identidad:** confirmar la dirección en revisión (Menhir + Grabado + capas de Hito) y cerrar fuentes, paleta y piezas definitivas (Fase 1).
 - **Experiencia:** atajos de teclado y detalles de interacción; propuesta en [Atajos y accesibilidad](../03_Experiencia/Atajos_y_accesibilidad.md) (Fase 2/3).
 - **MVP:** valores iniciales de tipos de conexión y si se admite GFM en Markdown (Fase 3).
 - **Arquitectura:** librería de estado, renderizador Markdown e índice espacial; cualquier adopción se justifica en [Stack](../05_Arquitectura/Stack.md) antes de instalar (Fase 2/3).
