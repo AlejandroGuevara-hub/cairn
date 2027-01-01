@@ -1,0 +1,202 @@
+/* Cairn · tokens de diseño aprobados (Fase 1)
+   Tema oscuro por defecto; el tema claro se activa con [data-theme="light"].
+   Los prototipos usan Google Fonts solo para evaluación. La app final debe
+   empaquetar Nova Round y JetBrains Mono como recursos locales. */
+
+:root {
+  color-scheme: dark;
+
+  /* Tipografía */
+  --font-display: "Nova Round", "Segoe UI", system-ui, sans-serif;
+  --font-ui: "Nova Round", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Mono", ui-monospace, monospace;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-size-2xs: 0.6rem;
+  --font-size-xs: 0.72rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.42rem;
+  --font-size-xl: 2rem;
+  --font-size-display: clamp(3.2rem, 8.4vw, 7.4rem);
+  --font-size-preview: 0.83rem;
+  --font-size-editor: 0.73rem;
+  --node-title-size: clamp(10px, 1.32cqw, 16px);
+  --node-title-size-hub: clamp(11px, 1.42cqw, 18px);
+  --leading-tight: 1.1;
+  --leading-normal: 1.5;
+  --leading-preview: 1.65;
+  --leading-editor: 1.72;
+  --tracking-tight: -0.02em;
+  --tracking-wide: 0.08em;
+  --tracking-wider: 0.14em;
+
+  /* Superficies y texto · tema oscuro */
+  --color-page: #0C0B09;
+  --color-app: #14120E;
+  --color-chrome: #191712;
+  --color-canvas: #17140F;
+  --color-surface: #211D17;
+  --color-surface-2: #2A251E;
+  --color-panel: #15120E;
+  --color-border: rgba(237, 227, 208, 0.14);
+  --color-text: #EFE6D6;
+  --color-text-muted: #A99E8B;
+  --color-text-faint: #918671;
+
+  /* Acento y selección */
+  --color-accent: #D46743;
+  --color-accent-strong: #A54321;
+  --color-accent-boundary: #C7512F;
+  --color-accent-contrast: #140D08;
+  --color-accent-soft: rgba(212, 103, 67, 0.16);
+  --color-selection: var(--color-accent-boundary);
+  --color-selection-ring: var(--color-accent-boundary);
+  --color-focus: var(--color-accent-boundary);
+
+  /* Capas y conexiones */
+  --color-layer-logic: #4F8F85;
+  --color-layer-design: #C7512F;
+  --color-edge: #776B58;
+  --color-edge-label: #A1937C;
+  --color-edge-lit: #D9A04C;
+
+  /* Nodos de papel */
+  --color-node-bg: #EFE5D3;
+  --color-node-text: #1B1711;
+  --color-node-muted: #5E5445;
+  --color-node-kicker: #7D4A35;
+  --color-node-border: rgba(27, 23, 17, 0.22);
+  --color-node-hover-border: var(--color-accent-boundary);
+  --color-node-selected-bg: #FBF3E3;
+
+  /* Inspector de papel */
+  --color-inspector-bg: #F1E8D7;
+  --color-inspector-text: #1B1711;
+  --color-inspector-muted: #625747;
+  --color-inspector-border: rgba(27, 23, 17, 0.25);
+  --color-inspector-field: rgba(27, 23, 17, 0.055);
+
+  /* Controles flotantes y fondo del tablero */
+  --color-chip-bg: rgba(25, 22, 17, 0.9);
+  --color-layers-bg: rgba(21, 18, 14, 0.92);
+  --color-canvas-vignette: rgba(4, 3, 2, 0.55);
+  --canvas-pattern:
+    radial-gradient(circle at 62% 68%, rgba(199, 81, 47, 0.085), transparent 42%),
+    radial-gradient(rgba(237, 227, 208, 0.1) 0.6px, transparent 0.85px);
+  --canvas-pattern-size: auto, 6px 6px;
+  --canvas-pattern-position: 0 0, 0 0;
+
+  /* Espaciado · base 4 px */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Radios · geometría dura de Menhir */
+  --radius-none: 0px;
+  --radius-chip: 2px;
+  --radius-frame: 5px;
+  --radius-pill: 999px;
+
+  /* Sombras */
+  --shadow-window: 0 36px 84px rgba(0, 0, 0, 0.52);
+  --shadow-layers: 0 12px 28px rgba(0, 0, 0, 0.22);
+  --shadow-node: 4px 4px 0 rgba(0, 0, 0, 0.45);
+  --shadow-node-selected:
+    0 0 0 2px var(--color-accent-boundary),
+    6px 6px 0 rgba(199, 81, 47, 0.72);
+
+  /* Opacidades de foco */
+  --dim-opacity: 0.15;
+  --edge-dim-opacity: 0.1;
+
+  /* Dimensiones de interfaz */
+  --topbar-height: 56px;
+  --inspector-width: 356px;
+  --inspector-width-compact: 286px;
+  --layers-pill-height: 42px;
+  --canvas-frame-width: 2px;
+
+  /* Movimiento */
+  --duration-fast: 120ms;
+  --duration-base: 180ms;
+  --duration-theme: 350ms;
+  --duration-camera: 280ms;
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --color-page: #DCD3C1;
+  --color-app: #EFE7D6;
+  --color-chrome: #E9DFCC;
+  --color-canvas: #EDE4D2;
+  --color-surface: #F7F0E2;
+  --color-surface-2: #E6DBC8;
+  --color-panel: #E3D8C4;
+  --color-border: rgba(27, 23, 17, 0.2);
+  --color-text: #1B1711;
+  --color-text-muted: #625747;
+  --color-text-faint: #665A48;
+
+  --color-accent: #94351B;
+  --color-accent-strong: #94351B;
+  --color-accent-boundary: #94351B;
+  --color-accent-contrast: #FFF7EA;
+  --color-accent-soft: rgba(148, 53, 27, 0.16);
+  --color-selection: var(--color-accent-boundary);
+  --color-selection-ring: var(--color-accent-boundary);
+  --color-focus: var(--color-accent-boundary);
+
+  --color-layer-logic: #2F6A61;
+  --color-layer-design: #94351B;
+  --color-edge: #8B7D68;
+  --color-edge-label: #6A5F4D;
+  --color-edge-lit: #94351B;
+
+  --color-node-bg: #FFFBF2;
+  --color-node-text: #1B1711;
+  --color-node-muted: #5E5445;
+  --color-node-kicker: #7D4A35;
+  --color-node-border: rgba(27, 23, 17, 0.24);
+  --color-node-hover-border: var(--color-accent-boundary);
+  --color-node-selected-bg: #FFFDF6;
+
+  --color-inspector-bg: #F8F1E2;
+  --color-inspector-text: #1B1711;
+  --color-inspector-muted: #625747;
+  --color-inspector-border: rgba(27, 23, 17, 0.25);
+  --color-inspector-field: rgba(27, 23, 17, 0.05);
+
+  --color-chip-bg: rgba(248, 241, 226, 0.92);
+  --color-layers-bg: rgba(248, 241, 226, 0.94);
+  --color-canvas-vignette: rgba(95, 75, 45, 0.16);
+  --canvas-pattern:
+    radial-gradient(circle at 62% 68%, rgba(148, 53, 27, 0.09), transparent 42%),
+    radial-gradient(rgba(27, 23, 17, 0.14) 0.6px, transparent 0.85px);
+
+  --shadow-window: 0 36px 84px rgba(70, 54, 30, 0.24);
+  --shadow-layers: 0 12px 28px rgba(70, 54, 30, 0.16);
+  --shadow-node: 4px 4px 0 rgba(27, 23, 17, 0.22);
+  --shadow-node-selected:
+    0 0 0 2px var(--color-accent-boundary),
+    6px 6px 0 rgba(148, 53, 27, 0.7);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-theme: 0ms;
+    --duration-camera: 0ms;
+  }
+}
