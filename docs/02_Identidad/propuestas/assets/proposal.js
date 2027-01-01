@@ -99,14 +99,15 @@
       note: [
         "# Sistema visual",
         "",
-        "La identidad de Cairn traduce el **montón de piedras** en un lenguaje sereno: piedra, tinta y una señal cálida.",
+        "La identidad de Cairn traduce el **montón de piedras** en un lenguaje sereno: piedra, tinta, papel y una señal de óxido.",
         "",
         "## Decisiones",
         "- El contenido manda; la interfaz se retira.",
         "- Las capas atenúan, no decoran.",
         "- Cada nodo es un hito; cada conexión, un camino.",
+        "- Menhir da la estructura; Grabado, la materia; Hito, las capas; Nova Round, la voz.",
         "",
-        "> Propuesta de dirección visual para revisar contigo.",
+        "> Identidad aprobada: Menhir + Grabado + capas de Hito + Nova Round.",
       ].join("\n"),
     },
     typo: {

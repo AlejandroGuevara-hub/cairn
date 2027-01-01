@@ -1,7 +1,7 @@
 ---
 id: IDN-001
 tipo: nota
-estado: propuesto
+estado: vigente
 alcance: identidad
 fase: 1
 actualizado: 2027-01-01
@@ -9,11 +9,11 @@ actualizado: 2027-01-01
 
 # Propuestas de identidad visual
 
-Cinco direcciones visuales para Cairn, creadas para que el usuario compare y elija una base antes de fijar tokens, assets o código. **Ninguna es normativa todavía**: hasta que haya una dirección aprobada, [Identidad visual](../Identidad_visual.md) sigue pendiente.
+Cinco direcciones visuales creadas para comparar y elegir una base antes de fijar tokens, assets o código. **La identidad ya está aprobada**; estas propuestas se conservan como archivo comparativo no normativo. Las reglas vigentes están en [Identidad visual](../Identidad_visual.md).
 
-## Dirección en revisión
+## Dirección aprobada
 
-El usuario eligió **Menhir** como base. La [dirección en revisión](../direccion-elegida/index.html) cruza la estructura y tipografía de Menhir con la paleta y el fondo de Grabado, el selector de capas flotante de Hito y elimina los adornos de puntos y cuadritos. Está pendiente de confirmación visual; las cinco propuestas originales se conservan para comparar.
+El usuario eligió **Menhir** como base y la identidad se cerró como **Menhir + Grabado + capas de Hito + Nova Round**. La [dirección aprobada](../direccion-elegida/index.html) cruza la estructura de Menhir con la paleta y el fondo de Grabado, el selector de capas flotante de Hito y Nova Round como fuente principal; además elimina los adornos de puntos y cuadritos. Las piezas normativas están en [Marca](../Marca.md), [Tipografía](../Tipografia.md), [Tokens](../Tokens.md) y [Estilo del tablero](../Estilo_del_tablero.md).
 
 ## Cómo abrirlas
 
@@ -33,6 +33,8 @@ El usuario eligió **Menhir** como base. La [dirección en revisión](../direcci
 
 Todas usan la misma escena de prueba: 8 nodos y 9 conexiones sobre el proyecto «Identidad», con notas Markdown propias, capas Lógica y Diseño, y variante clara.
 
+La propuesta original de Menhir usaba Archivo Black e Inter Tight; la identidad aprobada la reinterpreta con **Nova Round** y JetBrains Mono.
+
 ## Interacciones comunes
 
 - **Tema:** botón de la topbar para alternar oscuro y claro. También se puede abrir con `?theme=light` o `?theme=dark`.
@@ -41,14 +43,14 @@ Todas usan la misma escena de prueba: 8 nodos y 9 conexiones sobre el proyecto �
 - **Editor:** pestañas Editar y Vista previa con render Markdown simple y conteo de palabras.
 - **Galería:** cada miniatura se escala desde un iframe de 1280 × 800; `?embed=1` oculta la navegación de la propuesta.
 
-## Qué mirar al elegir
+## Cómo se eligió
 
-1. ¿Qué dirección se siente más Cairn: tranquila, técnica, atmosférica, editorial o rotunda?
-2. ¿Qué tipografía funciona mejor para títulos de nodos y textos largos?
-3. ¿Qué inspector y qué control de capas resultan más claros?
-4. ¿Qué piezas de otras propuestas valdría la pena mezclar?
+1. Qué dirección se siente más Cairn: tranquila, técnica, atmosférica, editorial o rotunda.
+2. Qué tipografía funciona mejor para títulos de nodos y textos largos.
+3. Qué inspector y qué control de capas resultan más claros.
+4. Qué piezas de otras propuestas valdría la pena mezclar.
 
-No hace falta aceptar una propuesta completa: la decisión puede ser una base más piezas concretas de las demás.
+La decisión quedó cerrada en **Menhir como base**, con paleta y fondo de Grabado, capas de Hito y Nova Round. Esta galería sirve para consultar el proceso y comparar las propuestas originales.
 
 ## Estructura de la carpeta
 
@@ -60,6 +62,9 @@ No hace falta aceptar una propuesta completa: la decisión puede ser una base m�
 ## Relacionados
 
 - [Identidad visual](../Identidad_visual.md)
+- [Dirección aprobada](../direccion-elegida/index.html)
+- [Marca](../Marca.md)
+- [Tokens](../Tokens.md)
 - [Estado del proyecto](../../00_Inicio/Estado_del_proyecto.md)
 - [Roadmap](../../06_Roadmap/Roadmap.md)
 - [Registro de cambios](../../08_IA/Registro_de_cambios.md)
