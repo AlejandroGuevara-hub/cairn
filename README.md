@@ -6,10 +6,12 @@ El nombre viene de los *cairns*: montones de piedras que los caminantes dejan pa
 
 ## Estado
 
-**Fase 1 en curso:** cinco propuestas de identidad visual listas para revisión. Todavía no hay código de la aplicación; después viene el esqueleto navegable.
+**Fase 1 completada:** identidad visual aprobada (**Menhir + Grabado + capas de Hito + Nova Round**). El prototipo interactivo, los logos, el style tile y los tokens están listos. Todavía no hay código de la aplicación; la siguiente fase es el esqueleto navegable en Tauri 2.
 
-- [Dirección en revisión: Menhir + Grabado](docs/02_Identidad/direccion-elegida/index.html)
-- [Propuestas de identidad visual](docs/02_Identidad/propuestas/index.html)
+- [Identidad visual aprobada](docs/02_Identidad/Identidad_visual.md)
+- [Prototipo de la identidad](docs/02_Identidad/direccion-elegida/index.html)
+- [Style tile](docs/02_Identidad/assets/style-tile.svg)
+- [Propuestas originales (archivo)](docs/02_Identidad/propuestas/index.html)
 - [Estado del proyecto](docs/00_Inicio/Estado_del_proyecto.md)
 - [Hoja de ruta](docs/06_Roadmap/Roadmap.md)
 

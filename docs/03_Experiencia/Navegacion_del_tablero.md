@@ -4,7 +4,7 @@ tipo: nota
 estado: vigente
 alcance: experiencia
 fase: 0
-actualizado: 2026-12-30
+actualizado: 2027-01-01
 ---
 
 # Navegación del tablero
@@ -48,10 +48,12 @@ La asignación exacta de gestos y atajos se propone en [Atajos y accesibilidad](
 
 - Límites concretos de zoom mínimo y máximo: se calibran en Fase 2.
 - ¿La rueda sola desplaza el tablero (propuesta) o hace zoom? Se decide junto con [Atajos y accesibilidad](Atajos_y_accesibilidad.md).
-- ¿Qué animación de zoom se percibe mejor con la identidad de Cairn? Se define en Fase 1/2.
+- ¿La transición de cámara de 280 ms con `--ease-out` resulta cómoda en todos los tamaños de tablero? La identidad ya fijó el movimiento en [Tokens](../02_Identidad/Tokens.md); se valida en Fase 2/3.
 
 ## Relacionados
 
 - [Capas de foco](Capas_de_foco.md)
 - [Nodos y conexiones](Nodos_y_conexiones.md)
+- [Estilo del tablero](../02_Identidad/Estilo_del_tablero.md)
+- [Tokens](../02_Identidad/Tokens.md)
 - [Renderizado y rendimiento](../05_Arquitectura/Renderizado_y_rendimiento.md)

@@ -3,20 +3,20 @@ id: INI-001
 tipo: moc
 estado: vigente
 alcance: inicio
-fase: 0
-actualizado: 2026-12-30
+fase: 2
+actualizado: 2027-01-01
 ---
 
 # Cairn — Inicio
 
-**Cairn** es una aplicación de escritorio local-first para convertir proyectos en mapas visuales navegables. Cada proyecto es un tablero infinito de nodos y conexiones; el usuario decide dónde ubicarlos, cómo relacionarlos y qué contenido guardar en ellos. El nombre viene de los *cairns*: montones de piedras que marcan una ruta en el terreno.
+**Cairn** es una aplicación de escritorio local-first para convertir proyectos en mapas visuales navegables. Cada proyecto es un tablero infinito de nodos y conexiones; el usuario decide dónde ubicarlos, cómo relacionarlos y qué contenido guardar en ellos. El nombre viene de los *cairns*, montones de piedras que marcan una ruta en el terreno.
 
-Este baúl es la **documentación normativa** de Cairn. El código todavía no existe; la Fase 0 solo crea el baúl.
+Este baúl es la **documentación normativa** de Cairn. El código todavía no existe; la Fase 0 creó el baúl y la Fase 1 cerró la identidad visual.
 
 ## Estado rápido
 
-- **Fase actual:** Fase 0 completada (baúl de documentación).
-- **Siguiente fase:** Fase 1 — identidad visual.
+- **Fase actual:** Fase 1 completada (identidad visual aprobada); Fase 2 pendiente de iniciar.
+- **Siguiente fase:** Fase 2 — esqueleto navegable en Tauri 2; requiere instalar Rust y Build Tools.
 - **Repositorio:** público, licencia MIT, rama `main`.
 - Detalle y pendientes en [Estado del proyecto](Estado_del_proyecto.md).
 
@@ -26,7 +26,7 @@ Este baúl es la **documentación normativa** de Cairn. El código todavía no e
 |---|---|---|
 | `00_Inicio` | Mapa, estado, reglas del baúl y glosario | Este archivo |
 | `01_Producto` | Visión, alcance, no-objetivos, usuarios y casos de uso | [Visión](../01_Producto/Vision.md) |
-| `02_Identidad` | Marca, logo, paleta, tipografía y tokens (Fase 1) | [Identidad visual](../02_Identidad/Identidad_visual.md) |
+| `02_Identidad` | Marca, logo, paleta, tipografía, tokens y lenguaje del tablero (Fase 1, aprobada) | [Identidad visual](../02_Identidad/Identidad_visual.md) |
 | `03_Experiencia` | Navegación, nodos, conexiones, capas, editor y accesibilidad | [Navegación del tablero](../03_Experiencia/Navegacion_del_tablero.md) |
 | `04_Dominio` | Entidades, reglas del grafo, capas y portabilidad | [Modelo de dominio](../04_Dominio/Modelo_de_dominio.md) |
 | `05_Arquitectura` | Stack, persistencia, renderizado, seguridad y empaquetado | [Visión general](../05_Arquitectura/Vision_general.md) |
@@ -40,7 +40,7 @@ Este baúl es la **documentación normativa** de Cairn. El código todavía no e
 ## Por dónde empezar
 
 - **Si vas a auditar o programar:** [Contrato para agentes](../08_IA/Contrato_para_agentes.md) → [Orden de lectura](../08_IA/Orden_de_lectura.md).
-- **Si vas a diseñar:** [Visión](../01_Producto/Vision.md) → [Referencias visuales](../10_Referencias/Referencias_visuales.md) → [Identidad visual](../02_Identidad/Identidad_visual.md).
+- **Si vas a diseñar o aplicar la identidad:** [Visión](../01_Producto/Vision.md) → [Referencias visuales](../10_Referencias/Referencias_visuales.md) → [Identidad visual](../02_Identidad/Identidad_visual.md) → [Marca](../02_Identidad/Marca.md) → [Tipografía](../02_Identidad/Tipografia.md) → [Tokens](../02_Identidad/Tokens.md) → [Estilo del tablero](../02_Identidad/Estilo_del_tablero.md).
 - **Si vas a tocar datos o persistencia:** [Modelo de dominio](../04_Dominio/Modelo_de_dominio.md) → [Reglas del grafo](../04_Dominio/Reglas_del_grafo.md) → [Persistencia y autosave](../05_Arquitectura/Persistencia_y_autosave.md).
 - **Si vas a tocar el tablero:** [Navegación del tablero](../03_Experiencia/Navegacion_del_tablero.md) → [Renderizado y rendimiento](../05_Arquitectura/Renderizado_y_rendimiento.md) → [Presupuestos de rendimiento](../09_Calidad/Presupuestos_de_rendimiento.md).
 

@@ -16,8 +16,8 @@ Cada fase se ejecuta en orden, con varios commits atómicos en español y push a
 | Fase | Objetivo | Estado | Tag |
 |---|---|---|---|
 | 0 | Baúl de Obsidian con la documentación normativa | Completada (2026-12-30) | `fase-0-baul` |
-| 1 | Identidad visual de Cairn | En curso: base Menhir elegida, dirección en revisión (2027-01-01) | `fase-1-identidad` |
-| 2 | Esqueleto navegable en Tauri 2 | Pendiente | `fase-2-esqueleto` |
+| 1 | Identidad visual de Cairn | Completada (2027-01-01) | `fase-1-identidad` |
+| 2 | Esqueleto navegable en Tauri 2 | Pendiente (siguiente) | `fase-2-esqueleto` |
 | 3 | MVP funcional en Windows | Pendiente | `fase-3-mvp` |
 | Post-MVP | Capas, medios, búsqueda, exportación, Android, colaboración | Documentado, sin fechas | — |
 
@@ -27,28 +27,26 @@ Cada fase se ejecuta en orden, con varios commits atómicos en español y push a
 
 **Cierre:** enlaces internos válidos, frontmatter completo, documentación consistente, commits publicados y tag `fase-0-baul`.
 
-## Fase 1 — Identidad visual
+## Fase 1 — Identidad visual (completada)
 
 **Objetivo:** definir la marca Cairn y el lenguaje visual del tablero antes de escribir la aplicación.
 
-**Estado (2027-01-01):** entregadas cinco propuestas visuales interactivas (Hito, Topografía, Marea, Grabado y Menhir) en la [galería comparativa](../02_Identidad/propuestas/index.html), con [nota de entrega](../02_Identidad/propuestas/README.md). El usuario eligió **Menhir** como base; la [dirección en revisión](../02_Identidad/direccion-elegida/index.html) aplica paleta y fondo de Grabado, capas flotantes de Hito y retira adornos de puntos y cuadritos. Son propuestas no normativas; falta la confirmación visual.
+**Estado (2027-01-01):** completada. El usuario eligió **Menhir** como base y aprobó la dirección **Menhir + Grabado + capas de Hito + Nova Round**. Las cinco propuestas originales (Hito, Topografía, Marea, Grabado y Menhir) quedan como archivo en la [galería comparativa](../02_Identidad/propuestas/index.html).
 
-- Concepto de marca y cinco direcciones visuales; el usuario elige una base y posibles mezclas.
-- Logo y símbolo SVG, versiones y favicon.
-- Tema oscuro: paleta, tipografía open source, escala, espaciado, radios, sombras y movimiento.
-- Lenguaje visual de fondo, nodos, conexiones, etiquetas, selección, capas atenuadas y LOD.
-- Style tile en SVG y tokens de diseño documentados.
+- [Identidad visual](../02_Identidad/Identidad_visual.md), [Marca](../02_Identidad/Marca.md), [Tipografía](../02_Identidad/Tipografia.md), [Tokens](../02_Identidad/Tokens.md) y [Estilo del tablero](../02_Identidad/Estilo_del_tablero.md).
+- [Prototipo interactivo aprobado](../02_Identidad/direccion-elegida/index.html) con tema oscuro y claro, capas, inspector, edición Markdown y vista previa; sin puntos ni cuadritos decorativos.
+- Logos SVG: [principal](../02_Identidad/assets/logo-principal.svg), [horizontal](../02_Identidad/assets/logo-horizontal.svg), [monocromo](../02_Identidad/assets/logo-monocromo.svg), [símbolo](../02_Identidad/assets/simbolo.svg) y [favicon](../02_Identidad/assets/favicon.svg).
+- [Style tile](../02_Identidad/assets/style-tile.svg) y tokens listos para consumo en [tokens.css](../02_Identidad/assets/tokens.css).
+- Paleta oscura principal y variante clara preparada; contrastes AA documentados; Nova Round 400 sin negrita sintética; JetBrains Mono para lo técnico.
 
-**Puerta de salida:** aprobación explícita del usuario sobre la dirección y los assets. Después se crea el tag `fase-1-identidad`.
+**Cierre:** aprobación explícita del usuario, validadores del baúl sin errores, assets y notas normativas publicados. Tag `fase-1-identidad`.
 
-Punto de partida: [Identidad visual](../02_Identidad/Identidad_visual.md).
-
-## Fase 2 — Esqueleto navegable
+## Fase 2 — Esqueleto navegable (siguiente)
 
 **Prerrequisito:** instalar Rust y Visual Studio Build Tools con C++ (con aprobación), y verificar `npm run tauri dev`.
 
 - Proyecto Tauri 2 + React + TypeScript + Vite con lint, formato y pruebas base.
-- Tema oscuro aplicado desde los tokens.
+- Tema oscuro aplicado desde los tokens y fuentes Nova Round y JetBrains Mono empaquetadas localmente.
 - Biblioteca de proyectos, shell de la app y panel lateral.
 - Carpetas de proyecto con manifest, SQLite, migraciones y repositorio de persistencia.
 - Viewport infinito con pan, zoom, culling básico y escena de prueba solo para desarrollo.

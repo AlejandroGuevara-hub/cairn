@@ -4,7 +4,7 @@ tipo: nota
 estado: vigente
 alcance: agentes
 fase: 0
-actualizado: 2026-12-30
+actualizado: 2027-01-01
 ---
 
 # Orden de lectura
@@ -30,7 +30,8 @@ Lee primero esta secuencia base y después las notas del ámbito de tu tarea. No
 
 ### Identidad y experiencia visual
 
-- [Identidad visual](../02_Identidad/Identidad_visual.md) (IDN-000), [propuestas de identidad](../02_Identidad/propuestas/README.md) (IDN-001) y [dirección en revisión](../02_Identidad/direccion-elegida/README.md) (IDN-002)
+- [Identidad visual](../02_Identidad/Identidad_visual.md) (IDN-000), [Marca](../02_Identidad/Marca.md) (IDN-003), [Tipografía](../02_Identidad/Tipografia.md) (IDN-004), [Tokens](../02_Identidad/Tokens.md) (IDN-005) y [Estilo del tablero](../02_Identidad/Estilo_del_tablero.md) (IDN-006)
+- [Dirección aprobada](../02_Identidad/direccion-elegida/README.md) (IDN-002) y [propuestas originales](../02_Identidad/propuestas/README.md) (IDN-001), como archivo comparativo
 - [Referencias visuales](../10_Referencias/Referencias_visuales.md) (REF-001)
 - [Navegación del tablero](../03_Experiencia/Navegacion_del_tablero.md) (EXP-001)
 - [Nodos y conexiones](../03_Experiencia/Nodos_y_conexiones.md) (EXP-002)

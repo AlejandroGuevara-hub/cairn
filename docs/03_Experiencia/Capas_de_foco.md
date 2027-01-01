@@ -4,7 +4,7 @@ tipo: nota
 estado: vigente
 alcance: experiencia
 fase: 0
-actualizado: 2026-12-30
+actualizado: 2027-01-01
 ---
 
 # Capas de foco
@@ -41,16 +41,21 @@ La interfaz de capas se implementa después del MVP:
 
 En el MVP, el menú lateral puede mostrar la capa “General” como contexto, pero no permite gestionar capas.
 
+## Tema visual
+
+La apariencia de la atenuación se fijó en la identidad aprobada: los nodos fuera de foco usan `--dim-opacity: 0.15` y las conexiones `--edge-dim-opacity: 0.10`; en modo ocultar no se dibujan. La cápsula de capas y sus estados están en [Estilo del tablero](../02_Identidad/Estilo_del_tablero.md); los valores en [Tokens](../02_Identidad/Tokens.md).
+
 ## Preguntas abiertas
 
-- Nivel de atenuación de los nodos fuera de foco: se define en Fase 1 con la paleta y los tokens de opacidad.
 - ¿Debe poder marcarse una capa como inicial al abrir el proyecto, o basta con recordar la última capa activa? Propuesta: recordar la última.
-- ¿Cómo se representa visualmente una conexión entre dos nodos fuera de la capa activa en modo atenuado? Propuesta: muy tenue o no dibujada; se valida con prototipo.
+- ¿Se valida en Fase 2/3 que las conexiones fuera de foco se vean tan tenues como propone el prototipo, o conviene no dibujarlas ya en modo atenuado?
 - Si se elimina una capa, ¿los nodos que solo estaban en ella pasan a “General” o quedan sin capa? Propuesta: pasan a “General”; se decide antes de implementar.
 
 ## Relacionados
 
 - [Navegación del tablero](Navegacion_del_tablero.md)
 - [Modelo de capas](../04_Dominio/Modelo_de_capas.md)
+- [Estilo del tablero](../02_Identidad/Estilo_del_tablero.md)
+- [Tokens](../02_Identidad/Tokens.md)
 - [ADR-0005](../07_ADRs/ADR-0005-capas-de-foco.md)
 - [Post-MVP](../06_Roadmap/Post_MVP.md)

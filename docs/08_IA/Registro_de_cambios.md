@@ -40,11 +40,14 @@ Bitácora cronológica de los cambios relevantes del proyecto. No sustituye al h
 | 2027-01-01 | 1 | Galería comparativa y nota de entrega de propuestas | `docs/02_Identidad/propuestas/index.html`, `README.md`, `assets/gallery.css`, `assets/gallery.js` |
 | 2027-01-01 | 1 | Identidad, estado, roadmap y portada actualizados; propuestas abiertas a elección del usuario | `docs/02_Identidad/Identidad_visual.md`, `docs/00_Inicio/Estado_del_proyecto.md`, `docs/06_Roadmap/Roadmap.md`, `README.md` |
 | 2027-01-01 | 1 | El usuario elige Menhir como base; dirección en revisión con paleta y fondo de Grabado, capas flotantes de Hito y sin adornos de puntos o cuadritos | `docs/02_Identidad/direccion-elegida/`, `docs/02_Identidad/propuestas/index.html` |
+| 2027-01-01 | 1 | Identidad aprobada: Menhir + Grabado + capas de Hito + Nova Round; contraste, foco y énfasis sin negrita sintética en el prototipo | `docs/02_Identidad/direccion-elegida/index.html`, `styles.css`, `README.md` |
+| 2027-01-01 | 1 | Assets de marca: logo principal, horizontal, monocromo, símbolo, favicon y style tile SVG | `docs/02_Identidad/assets/` |
+| 2027-01-01 | 1 | Notas normativas de identidad: Marca, Tipografía, Tokens y Estilo del tablero; `tokens.css` con tema oscuro y claro | `IDN-003`, `IDN-004`, `IDN-005`, `IDN-006`; `docs/02_Identidad/assets/tokens.css` |
+| 2027-01-01 | 1 | Cierre de Fase 1: identidad, estado, roadmap, portada, orden de lectura, capas, navegación y galería actualizados; validadores OK | Tag `fase-1-identidad` |
 
 ## Próximas entradas
 
-- **Fase 1:** confirmación visual de la dirección en revisión, tokens y assets definitivos, style tile y cierre con tag `fase-1-identidad`.
-- **Fase 2:** instalación de Rust y Build Tools, esqueleto Tauri, tema, biblioteca de proyectos y viewport.
+- **Fase 2:** instalación de Rust y Build Tools, esqueleto Tauri, tema y fuentes locales, biblioteca de proyectos y viewport.
 - **Fase 3:** MVP funcional y criterios de aceptación.
 - **Post-MVP:** una entrada por bloque implementado.
 
