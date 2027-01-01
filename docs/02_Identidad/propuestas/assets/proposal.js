@@ -426,7 +426,7 @@
 
     const initialNode = document.querySelector(".node.is-selected") || nodes[0] || null;
 
-    setTheme(body.dataset.theme === "light" ? "light" : "dark");
+    setTheme(params.get("theme") === "light" || body.dataset.theme === "light" ? "light" : "dark");
     applyFocus("all");
     applyRest("dim");
     selectTab("edit");
