@@ -8,6 +8,8 @@ fase: 0
 
 # ADR-0001: Shell de escritorio con Tauri 2, React y TypeScript
 
+> **Actualización de Fase 2 (2027-01-01):** el shell, React, Vite y Rust mínimo siguen vigentes. El acceso a SQLite se implementa con el puente Rust mínimo de [ADR-0008](ADR-0008-puente-sqlite-rust-minimo.md), que sustituye a `tauri-plugin-sql`; los archivos usan `tauri-plugin-fs`.
+
 ## Contexto
 
 Cairn nace como aplicación de escritorio para Windows, local-first, con un tablero de miles de nodos que debe verse y sentirse ágil. El usuario dependerá en gran medida de IA para programar y quiere poder auditar la lógica sin dominar Rust. A futuro se consideran Linux, macOS y un visor Android; la colaboración será opcional y posterior.

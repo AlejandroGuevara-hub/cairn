@@ -8,6 +8,8 @@ fase: 0
 
 # ADR-0002: Almacenamiento con SQLite por proyecto y manifest JSON
 
+> **Actualización de Fase 2 (2027-01-01):** el formato de carpeta, el manifest y el esquema siguen vigentes. La implementación concreta del acceso a SQLite se rige por [ADR-0008](ADR-0008-puente-sqlite-rust-minimo.md), que sustituye a `tauri-plugin-sql` por un puente Rust mínimo con `rusqlite` para garantizar transacciones y rutas por proyecto.
+
 ## Contexto
 
 Cairn debe guardar proyectos con hasta miles de nodos y conexiones, autoguardar cambios con frecuencia, resistir cierres inesperados y mantener cada proyecto exportable. El usuario prefiere un proyecto portable que no dependa de Obsidian. Más adelante podría añadirse colaboración, pero no en el MVP.
@@ -50,7 +52,7 @@ Cada proyecto es una carpeta portable dentro del directorio de datos de la aplic
 
 - SQLite no es legible ni diffeable como texto; se documenta el esquema y se ofrecerá exportación legible opcional.
 - Hay que mantener migraciones y probar la recuperación.
-- Verificar en Fase 2 que `tauri-plugin-sql` permite manejar una base por proyecto en la ruta de datos; si no, se añadirá un comando Rust mínimo y documentado.
+- Verificar en Fase 2 que `tauri-plugin-sql` permite manejar una base por proyecto en la ruta de datos; si no, se añadirá un comando Rust mínimo y documentado. **Verificado en Fase 2:** no garantizaba transacciones ni migraciones por ruta dinámica; se adoptó el puente Rust de [ADR-0008](ADR-0008-puente-sqlite-rust-minimo.md).
 - La copia en caliente debe hacerse con la API de respaldo de SQLite o `VACUUM INTO`, no copiando archivos WAL.
 
 ## Relacionados
@@ -58,3 +60,4 @@ Cada proyecto es una carpeta portable dentro del directorio de datos de la aplic
 - [Modelo de dominio](../04_Dominio/Modelo_de_dominio.md)
 - [Proyecto y portabilidad](../04_Dominio/Proyecto_y_portabilidad.md)
 - [Persistencia y autosave](../05_Arquitectura/Persistencia_y_autosave.md)
+- [ADR-0008](ADR-0008-puente-sqlite-rust-minimo.md)

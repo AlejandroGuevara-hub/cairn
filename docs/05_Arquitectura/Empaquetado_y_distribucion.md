@@ -3,19 +3,22 @@ id: ARQ-006
 tipo: nota
 estado: vigente
 alcance: arquitectura
-fase: 0
-actualizado: 2026-12-30
+fase: 2
+actualizado: 2027-01-01
 ---
 
 # Empaquetado y distribución
 
 ## MVP (Fase 2 y Fase 3)
 
-- **Objetivo único:** Windows 10/11 con WebView2. El entorno de desarrollo ya tiene Windows 11 y WebView2.
-- **Sin instalador:** el MVP se ejecuta con `npm run tauri dev` o, si la build sin bundle es viable, con un binario portable. No se genera MSI ni NSIS en el MVP.
-- **Prerrequisitos de compilación:** cadena de Rust y Visual Studio Build Tools con C++. Se instalan al iniciar Fase 2 con aprobación del usuario.
+- **Objetivo único:** Windows 10/11 con WebView2. El entorno de desarrollo tiene Windows 11 y WebView2 `159.0.4402.78`.
+- **Sin instalador:** `src-tauri/tauri.conf.json` fija `bundle.active: false`; `npm run tauri build` genera el binario release sin MSI ni NSIS. En Fase 2 se verificó `src-tauri/target/release/cairn.exe`.
+- **Desarrollo:** `npm run tauri dev` inicia Vite y la app de escritorio.
+- **Prerrequisitos de compilación:** cadena de Rust y Visual Studio Build Tools con C++. Quedaron instaladas en Fase 2: Rust `1.101.0`, Cargo `1.101.0` y Visual Studio Build Tools 2022 17.14.47 con `VCTools`.
 - **Repositorio:** público, licencia MIT, rama `main`. Cada fase se cierra con commits publicados y un tag anotado (`fase-0-baul`, `fase-1-identidad`, `fase-2-esqueleto`, `fase-3-mvp`).
 - **Sin releases de GitHub en el MVP:** los tags de fase son hitos de desarrollo, no versiones descargables.
+- **Identificador:** `com.cairn.app`; los datos de usuario quedan en `%APPDATA%\com.cairn.app`. Tauri advierte que un identificador terminado en `.app` puede chocar con el formato de bundle de macOS; se revisará antes de portar a macOS.
+- **Fuentes:** Nova Round y JetBrains Mono se incluyen en el bundle de Vite desde `src/assets/fonts/`; no hay recursos remotos.
 
 ## Después del MVP
 
@@ -27,7 +30,7 @@ actualizado: 2026-12-30
 
 ## Otras plataformas
 
-- **Linux y macOS:** se abordan después de Windows. Tauri 2 los soporta, pero hay que validar WebKitGTK, códecs de video y empaquetado propios.
+- **Linux y macOS:** se abordan después de Windows. Tauri 2 los soporta, pero hay que validar WebKitGTK, códecs de video, empaquetado y el identificador de aplicación.
 - **Android:** solo visor de consulta y comentarios de algunos nodos, en una fase posterior. No se asume que la UI de escritorio se reutilice tal cual; se evaluará la mejor vía cuando llegue el momento.
 - No se promete paridad funcional entre plataformas.
 
@@ -37,7 +40,7 @@ actualizado: 2026-12-30
 2. Instalador probado en una instalación limpia de Windows.
 3. Migraciones de esquema verificadas.
 4. Documentación de usuario mínima y README actualizado.
-5. Licencia MIT y avisos de terceros revisados.
+5. Licencia MIT y avisos de terceros revisados, incluidas las licencias OFL de las fuentes.
 6. Tag de versión y notas de release.
 
 ## Relacionados
@@ -46,3 +49,4 @@ actualizado: 2026-12-30
 - [Roadmap](../06_Roadmap/Roadmap.md)
 - [Convenciones de Git y commits](../08_IA/Convenciones_de_git_y_commits.md)
 - [Estado del proyecto](../00_Inicio/Estado_del_proyecto.md)
+- [Evidencia de Fase 2](../09_Calidad/Evidencia_Fase_2.md)
