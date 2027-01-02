@@ -3,7 +3,7 @@ id: EXP-003
 tipo: nota
 estado: vigente
 alcance: experiencia
-fase: 0
+fase: 2
 actualizado: 2027-01-01
 ---
 
@@ -41,15 +41,22 @@ La interfaz de capas se implementa después del MVP:
 
 En el MVP, el menú lateral puede mostrar la capa “General” como contexto, pero no permite gestionar capas.
 
+## Estado en Fase 2
+
+- Al crear un proyecto se crea la capa **General** con cámara inicial `(0, 0, 1)` y se guarda como `activeLayerId` en `settings`.
+- La cápsula flotante del tablero muestra solo la capa activa **General**; no hay controles de gestión de capas.
+- La cámara de la capa activa se guarda con debounce de 500 ms y se restaura al reabrir el proyecto. En Fase 2 la única capa activa posible es General; la interfaz de capas sigue en post-MVP.
+
 ## Tema visual
 
 La apariencia de la atenuación se fijó en la identidad aprobada: los nodos fuera de foco usan `--dim-opacity: 0.15` y las conexiones `--edge-dim-opacity: 0.10`; en modo ocultar no se dibujan. La cápsula de capas y sus estados están en [Estilo del tablero](../02_Identidad/Estilo_del_tablero.md); los valores en [Tokens](../02_Identidad/Tokens.md).
 
 ## Preguntas abiertas
 
-- ¿Debe poder marcarse una capa como inicial al abrir el proyecto, o basta con recordar la última capa activa? Propuesta: recordar la última.
-- ¿Se valida en Fase 2/3 que las conexiones fuera de foco se vean tan tenues como propone el prototipo, o conviene no dibujarlas ya en modo atenuado?
+- ¿Debe poder marcarse una capa como inicial al abrir el proyecto, o basta con recordar la última capa activa? Propuesta: recordar la última; en Fase 2 la capa activa guardada es General.
+- ¿Se valida en Fase 3 que las conexiones fuera de foco se vean tan tenues como propone el prototipo, o conviene no dibujarlas ya en modo atenuado?
 - Si se elimina una capa, ¿los nodos que solo estaban en ella pasan a “General” o quedan sin capa? Propuesta: pasan a “General”; se decide antes de implementar.
+- ¿La cámara de “Ver todo” se conserva en la última capa activa o necesita un ajuste propio del proyecto? Se decide con la interfaz de capas.
 
 ## Relacionados
 
