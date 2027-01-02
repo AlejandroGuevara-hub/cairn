@@ -3,8 +3,8 @@ id: DOM-001
 tipo: nota
 estado: vigente
 alcance: dominio
-fase: 0
-actualizado: 2026-12-30
+fase: 2
+actualizado: 2027-01-01
 ---
 
 # Modelo de dominio
@@ -109,6 +109,10 @@ Las mutaciones pasan por comandos validados en el dominio y persistidos en una t
 
 `createBranch` crea en una sola transacción un nodo de texto y una conexión `branch` dirigida. Los comandos devuelven el estado resultante o un error de dominio; la interfaz no escribe SQL directamente.
 
+## Esquema físico v1 (Fase 2)
+
+El esquema inicial está implementado en [`src/infrastructure/sqlite/migrations.ts`](../../src/infrastructure/sqlite/migrations.ts) con tablas `layers`, `nodes`, `edges`, `layer_nodes` y `settings`, claves foráneas con `ON DELETE CASCADE`, restricciones de tamaño positivo, prohibición de auto-conexiones en `edges` e índices en `edges` y `layer_nodes`. La versión se guarda en `PRAGMA user_version` y en `manifest.schemaVersion`. El acceso se realiza con el puente Rust mínimo de [ADR-0008](../07_ADRs/ADR-0008-puente-sqlite-rust-minimo.md); el repositorio TypeScript traduce las columnas snake_case a los campos del dominio.
+
 ## Invariantes
 
 - Los extremos de una conexión existen siempre.
@@ -121,7 +125,8 @@ Las mutaciones pasan por comandos validados en el dominio y persistidos en una t
 
 - ¿Se necesita `updatedAt` por capa o basta con el del proyecto? Se mantiene por ahora para ordenar y auditar.
 - ¿Qué tipo de conexión personalizada se ofrece en el inspector del MVP? Ver [Nodos y conexiones](../03_Experiencia/Nodos_y_conexiones.md).
-- El esquema físico y las migraciones exactas se fijan en Fase 2; este documento es la fuente de dominio.
+- ¿Cuándo se añade un campo de cámara general para “Ver todo”? [DOM-003](Modelo_de_capas.md) lo deja abierto; en Fase 2 solo existe la capa General.
+- El esquema físico v1 y su migración quedaron fijados en Fase 2; las migraciones futuras se versionan en `migrations.ts` y actualizan `schemaVersion` y `PRAGMA user_version`.
 
 ## Relacionados
 

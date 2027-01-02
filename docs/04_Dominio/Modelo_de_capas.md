@@ -3,8 +3,8 @@ id: DOM-003
 tipo: nota
 estado: vigente
 alcance: dominio
-fase: 0
-actualizado: 2026-12-30
+fase: 2
+actualizado: 2027-01-01
 ---
 
 # Modelo de capas
@@ -23,7 +23,7 @@ Las capas de foco viven dentro del mismo tablero y del mismo proyecto. Su compor
 - **C-06:** Un nodo nuevo, incluido el creado por “Añadir rama”, se asocia a la capa activa.
 - **C-07:** Las conexiones no tienen capa propia. Su visibilidad se deriva de los extremos: ambos en foco, completa; uno fuera, atenuada u oculta; ambos fuera, atenuada u oculta.
 - **C-08:** El estado de vista se guarda en `settings`: `activeLayerId` (ULID o `null` para “Ver todo”) y `layerDisplayMode` (`"dim"` o `"hide"`, por defecto `"dim"`).
-- **C-09:** La cámara se guarda por capa, no por nodo ni por conexión. En “Ver todo” se usa la última cámara activa o una cámara general del proyecto; el detalle se define en Fase 2.
+- **C-09:** La cámara se guarda por capa, no por nodo ni por conexión. En Fase 2 solo existe la capa “General” y su cámara es la que se persiste; el comportamiento de “Ver todo” se define con la interfaz de capas en post-MVP.
 - **C-10:** La “rama principal” no tiene marca ni campo especial. Puede corresponder a “General” o a cualquier otra capa.
 
 ## Por qué no capas disjuntas
