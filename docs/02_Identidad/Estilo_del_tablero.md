@@ -3,7 +3,7 @@ id: IDN-006
 tipo: nota
 estado: vigente
 alcance: identidad
-fase: 1
+fase: 2
 actualizado: 2027-01-01
 ---
 
@@ -64,9 +64,9 @@ La selección no usa barra lateral, ni punto, ni insignia adicional. En modo ate
 Hereda de Hito la cápsula flotante, pero con la materia de Grabado y sin adornos:
 
 - Cápsula horizontal de `42px` de alto, radio `999px`, fondo `--color-layers-bg` con desenfoque de `16px`, borde `1px` `--color-border` y sombra de capas.
-- Contiene **Todo**, **Lógica**, **Diseño** y el conmutador **Atenuar / Ocultar**. No muestra cabecera, contadores, índices, títulos de pie ni puntos de color.
-- Botón de capa: Nova Round `0.72rem`, padding compacto, radio `999px`; inactivo en `--color-text-muted`; hover con `--color-surface` y `--color-text`; activo con `--color-surface-2`, borde `--color-border` y `--color-text`.
-- Conmutador El resto: pastilla interior de bajo contraste, botones de `0.64rem`; el estado activo se distingue por pastilla y texto, no por un punto.
+- En el prototipo de identidad contiene **Todo**, **Lógica**, **Diseño** y el conmutador **Atenuar / Ocultar** como muestra visual. En el MVP solo existe la capa **General** y no hay gestión de capas: la cápsula de la app muestra la etiqueta **Capa** y la capa activa **General** sin controles de gestión, sin puntos ni contadores.
+- Cuando exista interfaz de capas (post-MVP), los botones de capa usarán Nova Round `0.72rem`, padding compacto, radio `999px`; inactivo en `--color-text-muted`; hover con `--color-surface` y `--color-text`; activo con `--color-surface-2`, borde `--color-border` y `--color-text`.
+- El conmutador de atenuación, cuando exista, será una pastilla interior de bajo contraste con botones de `0.64rem`; el estado activo se distingue por pastilla y texto, no por un punto.
 - Foco de teclado visible con `--color-focus`; área interactiva mínima de 32 px de alto; nombres accesibles en cada botón.
 
 ## Inspector de papel
@@ -97,13 +97,13 @@ Hereda de Hito la cápsula flotante, pero con la materia de Grabado y sin adorno
 
 ## Niveles de detalle y zoom
 
-El umbral exacto se calibra en Fase 2 con [Renderizado y rendimiento](../05_Arquitectura/Renderizado_y_rendimiento.md). Reglas visuales:
+Los umbrales se calibraron en Fase 2 con [Renderizado y rendimiento](../05_Arquitectura/Renderizado_y_rendimiento.md) y la [Evidencia de Fase 2](../09_Calidad/Evidencia_Fase_2.md). Reglas visuales:
 
-1. Al alejar, se ocultan primero etiquetas de conexión y metadatos; después el kicker.
+1. Al alejar, se ocultan primero etiquetas de conexión y metadatos; después el kicker. En Fase 2: LOD `full` desde zoom `0.6`, `compact` desde `0.4` (sin metadatos) y `minimal` por debajo (sin metadatos ni kicker).
 2. Los nodos lejanos conservan papel, título y borde; no se sustituyen por puntos, cuadrados ni cajas vacías.
 3. Nunca se desenfoca el texto para simular lejanía.
 4. La selección, la cápsula de capas y el inspector mantienen su legibilidad en todos los niveles.
-5. Los límites de zoom mínimo y máximo se fijan en Fase 2 y se documentan allí.
+5. Los límites de zoom se fijaron en Fase 2: mínimo `0.2` (20 %) y máximo `3.0` (300 %).
 
 ## Lista rápida de verificación
 

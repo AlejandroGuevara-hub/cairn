@@ -3,7 +3,7 @@ id: IDN-004
 tipo: nota
 estado: vigente
 alcance: identidad
-fase: 1
+fase: 2
 actualizado: 2027-01-01
 ---
 
@@ -65,9 +65,10 @@ Los títulos escalan con el ancho del lienzo para no perder legibilidad al hacer
 ## Carga y empaquetado
 
 - Los prototipos de Fase 1 cargan **Nova Round** y **JetBrains Mono** desde Google Fonts con `display=swap`; es solo una dependencia de evaluación.
-- La aplicación final **no debe depender de red**: en Fase 2 se empaquetarán los archivos `.woff2` locales y sus licencias OFL dentro de los recursos de la app.
-- Mientras se integra el empaquetado local, los fallbacks del sistema mantienen la interfaz legible, pero no representan la identidad aprobada.
-- En Fase 2/3 se validará la legibilidad de Nova Round en textos largos y con zoom al 200 %.
+- La aplicación **no depende de red**: en Fase 2 se empaquetaron `src/assets/fonts/nova-round-latin.woff2` (Nova Round 400) y `src/assets/fonts/jetbrains-mono-latin.woff2` (JetBrains Mono variable 400–800), declarados con `@font-face` en `src/styles/fonts.css`.
+- Las licencias viajan con la app en `src/assets/fonts/OFL-NovaRound.txt` y `src/assets/fonts/OFL-JetBrainsMono.txt`. La build de Vite incluye las fuentes como recursos locales y la CSP solo permite `font-src 'self'`.
+- Los fallbacks del sistema siguen definidos para casos de error de carga, pero no representan la identidad aprobada.
+- La legibilidad de Nova Round en textos largos y con zoom al 200 % se valida en Fase 3, cuando existan notas editables y contenido Markdown real.
 
 ## Relacionados
 
