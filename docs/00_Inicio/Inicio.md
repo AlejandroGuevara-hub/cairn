@@ -3,7 +3,7 @@ id: INI-001
 tipo: moc
 estado: vigente
 alcance: inicio
-fase: 2
+fase: 3
 actualizado: 2027-01-01
 ---
 
@@ -11,14 +11,14 @@ actualizado: 2027-01-01
 
 **Cairn** es una aplicación de escritorio local-first para convertir proyectos en mapas visuales navegables. Cada proyecto es un tablero infinito de nodos y conexiones; el usuario decide dónde ubicarlos, cómo relacionarlos y qué contenido guardar en ellos. El nombre viene de los *cairns*, montones de piedras que marcan una ruta en el terreno.
 
-Este baúl es la **documentación normativa** de Cairn. El código todavía no existe; la Fase 0 creó el baúl y la Fase 1 cerró la identidad visual.
+Este baúl es la **documentación normativa** de Cairn. La Fase 0 creó el baúl, la Fase 1 cerró la identidad visual y la Fase 2 entregó el esqueleto navegable en Tauri 2 con código en `src/` y `src-tauri/`.
 
 ## Estado rápido
 
-- **Fase actual:** Fase 1 completada (identidad visual aprobada); Fase 2 pendiente de iniciar.
-- **Siguiente fase:** Fase 2 — esqueleto navegable en Tauri 2; requiere instalar Rust y Build Tools.
-- **Repositorio:** público, licencia MIT, rama `main`.
-- Detalle y pendientes en [Estado del proyecto](Estado_del_proyecto.md).
+- **Fase actual:** Fase 2 completada (esqueleto navegable en Tauri 2); Fase 3 pendiente de iniciar.
+- **Siguiente fase:** Fase 3 — MVP funcional en Windows: proyectos CRUD, nodos y conexiones, editor Markdown y autosave.
+- **Repositorio:** público, licencia MIT, rama `main`; Rust y Build Tools ya instalados.
+- Detalle, evidencia y pendientes en [Estado del proyecto](Estado_del_proyecto.md) y [Evidencia de Fase 2](../09_Calidad/Evidencia_Fase_2.md).
 
 ## Mapa del baúl
 

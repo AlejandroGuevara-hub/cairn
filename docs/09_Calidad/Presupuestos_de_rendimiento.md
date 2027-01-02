@@ -3,8 +3,8 @@ id: CAL-002
 tipo: nota
 estado: propuesto
 alcance: calidad
-fase: 0
-actualizado: 2026-12-30
+fase: 2
+actualizado: 2027-01-01
 ---
 
 # Presupuestos de rendimiento
@@ -45,11 +45,17 @@ Los datos de la escena se generan de forma sintética y reproducible; no se comm
 - Los videos post-MVP se reproducen de uno en uno y se liberan al salir del viewport.
 - El debounce de autosave puede perder los últimos cambios no confirmados ante un cierre forzado; no es un problema de rendimiento sino la contrapartida aceptada de no bloquear la escritura.
 
+## Primera medición (Fase 2)
+
+En la escena de desarrollo de 2,000 nodos, sin conexiones todavía, se midió un pan continuo de 5 s con **60.18 FPS promedio** y 20–29 nodos montados de 2,000 a zoom 72 %. El culling dejó 121 nodos montados a zoom 25 % con LOD `minimal`. El entorno completo y el método están en [Evidencia de Fase 2](Evidencia_Fase_2.md).
+
+Esta medición valida la base del motor y el presupuesto de pan/zoom para nodos; la escena típica completa con 2,500 conexiones, capas y Markdown variado, y la escena de estrés de 5,000 nodos y 6,000 conexiones, se miden en Fase 3. La herramienta de perfilado de referencia será DevTools de WebView2 y el contador de nodos montados de la escena de desarrollo.
+
 ## Preguntas abiertas
 
-- ¿Los objetivos de FPS y apertura se confirman tal cual antes de Fase 3?
-- ¿Cuál es el techo de memoria aceptable en reposo y con la escena típica?
-- ¿Qué herramienta de perfilado se usa como referencia oficial en Fase 2?
+- ¿Los objetivos de FPS y apertura se confirman tal cual antes de Fase 3? La medición de nodos de Fase 2 es favorable; falta la escena completa.
+- ¿Cuál es el techo de memoria aceptable en reposo y con la escena típica? Se fija tras medir en Fase 3.
+- ¿Qué estructura de índice espacial se adopta si el culling lineal deja de cumplir el presupuesto? Se decide con mediciones de Fase 3.
 
 ## Relacionados
 

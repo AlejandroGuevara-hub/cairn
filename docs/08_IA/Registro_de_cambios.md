@@ -3,7 +3,7 @@ id: IA-005
 tipo: nota
 estado: vigente
 alcance: agentes
-fase: 0
+fase: 2
 actualizado: 2027-01-01
 ---
 
@@ -44,11 +44,18 @@ Bitácora cronológica de los cambios relevantes del proyecto. No sustituye al h
 | 2027-01-01 | 1 | Assets de marca: logo principal, horizontal, monocromo, símbolo, favicon y style tile SVG | `docs/02_Identidad/assets/` |
 | 2027-01-01 | 1 | Notas normativas de identidad: Marca, Tipografía, Tokens y Estilo del tablero; `tokens.css` con tema oscuro y claro | `IDN-003`, `IDN-004`, `IDN-005`, `IDN-006`; `docs/02_Identidad/assets/tokens.css` |
 | 2027-01-01 | 1 | Cierre de Fase 1: identidad, estado, roadmap, portada, orden de lectura, capas, navegación y galería actualizados; validadores OK | Tag `fase-1-identidad` |
+| 2027-01-01 | 2 | Cadena de compilación instalada y verificada: Rust 1.101.0, Cargo 1.101.0 y Visual Studio Build Tools 2022 con `VCTools` | `rustup show`, `rustc --version`, `vswhere` |
+| 2027-01-01 | 2 | Base Tauri 2 + React 19 + TypeScript 5.9 + Vite 8 con ESLint, Prettier, Vitest y Testing Library; scripts y configuración de calidad | `package.json`, `src-tauri/`, `eslint.config.js`, `vite.config.ts` |
+| 2027-01-01 | 2 | Fuentes Nova Round y JetBrains Mono empaquetadas con OFL y shell con tokens de identidad; tema oscuro sin red | `src/assets/fonts/`, `src/styles/`, `ARQ-002`, `IDN-004` |
+| 2027-01-01 | 2 | Dominio de proyectos con ULID propio, manifest, capa General y cámara/culling/LOD; almacén portable con manifest atómico y reporte de no legibles | `src/domain/`, `src/infrastructure/tauri/TauriProjectStore.ts`, `IDN-006`, `DOM-004` |
+| 2027-01-01 | 2 | SQLite por proyecto con esquema v1, migraciones transaccionales, copia previa y repositorio; puente Rust mínimo con `rusqlite` documentado en ADR-0008 | `src-tauri/src/db.rs`, `src/infrastructure/sqlite/`, `src/application/ProjectService.ts`, `ADR-0008` |
+| 2027-01-01 | 2 | Biblioteca de proyectos, shell, panel lateral vacío y viewport infinito con pan, zoom hacia puntero, culling, LOD, escena de desarrollo y cámara persistida | `src/app/`, `src/application/devScene.ts`, `ARQ-004`, `EXP-001` |
+| 2027-01-01 | 2 | Verificación: 27 pruebas, lint, formato, tipos, Rust fmt/clippy/check, build de Vite y binario release sin instalador; medición inicial de 60.18 FPS con 2,000 nodos | `npm test`, `npm run tauri build`, `CAL-003` |
+| 2027-01-01 | 2 | Cierre de Fase 2: documentación canónica actualizada, evidencia registrada, commits publicados y tag de fase | Tag `fase-2-esqueleto`, [Evidencia de Fase 2](../09_Calidad/Evidencia_Fase_2.md) |
 
 ## Próximas entradas
 
-- **Fase 2:** instalación de Rust y Build Tools, esqueleto Tauri, tema y fuentes locales, biblioteca de proyectos y viewport.
-- **Fase 3:** MVP funcional y criterios de aceptación.
+- **Fase 3:** MVP funcional, criterios de aceptación, editor Markdown y rendimiento con conexiones.
 - **Post-MVP:** una entrada por bloque implementado.
 
 ## Relacionados

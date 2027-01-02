@@ -55,7 +55,7 @@ Lee primero esta secuencia base y después las notas del ámbito de tu tarea. No
 - [Modelo de capas](../04_Dominio/Modelo_de_capas.md) (DOM-003)
 - [Proyecto y portabilidad](../04_Dominio/Proyecto_y_portabilidad.md) (DOM-004)
 - [Persistencia y autosave](../05_Arquitectura/Persistencia_y_autosave.md) (ARQ-003)
-- [ADR-0002](../07_ADRs/ADR-0002-almacenamiento-sqlite-por-proyecto.md), [ADR-0004](../07_ADRs/ADR-0004-grafo-libre-y-conexiones-tipadas.md), [ADR-0007](../07_ADRs/ADR-0007-colaboracion-futura-sin-crdt.md)
+- [ADR-0002](../07_ADRs/ADR-0002-almacenamiento-sqlite-por-proyecto.md), [ADR-0004](../07_ADRs/ADR-0004-grafo-libre-y-conexiones-tipadas.md), [ADR-0007](../07_ADRs/ADR-0007-colaboracion-futura-sin-crdt.md), [ADR-0008](../07_ADRs/ADR-0008-puente-sqlite-rust-minimo.md)
 
 ### Markdown y seguridad
 
@@ -69,11 +69,13 @@ Lee primero esta secuencia base y después las notas del ámbito de tu tarea. No
 - [Stack](../05_Arquitectura/Stack.md) (ARQ-002)
 - [Empaquetado y distribución](../05_Arquitectura/Empaquetado_y_distribucion.md) (ARQ-006)
 - [ADR-0001](../07_ADRs/ADR-0001-shell-tauri-2.md)
+- [ADR-0008](../07_ADRs/ADR-0008-puente-sqlite-rust-minimo.md)
 
 ### Pruebas y cierre de fase
 
 - [Estrategia de pruebas](../09_Calidad/Estrategia_de_pruebas.md) (CAL-001)
 - [Presupuestos de rendimiento](../09_Calidad/Presupuestos_de_rendimiento.md) (CAL-002)
+- [Evidencia de Fase 2](../09_Calidad/Evidencia_Fase_2.md) (CAL-003)
 - [Definición de terminado](Definicion_de_terminado.md) (IA-003)
 - [Checklist de auditoría](Checklist_de_auditoria.md) (IA-004)
 - [Convenciones de Git y commits](Convenciones_de_git_y_commits.md) (IA-006)

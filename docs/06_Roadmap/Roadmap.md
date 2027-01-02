@@ -17,8 +17,8 @@ Cada fase se ejecuta en orden, con varios commits atómicos en español y push a
 |---|---|---|---|
 | 0 | Baúl de Obsidian con la documentación normativa | Completada (2026-12-30) | `fase-0-baul` |
 | 1 | Identidad visual de Cairn | Completada (2027-01-01) | `fase-1-identidad` |
-| 2 | Esqueleto navegable en Tauri 2 | Pendiente (siguiente) | `fase-2-esqueleto` |
-| 3 | MVP funcional en Windows | Pendiente | `fase-3-mvp` |
+| 2 | Esqueleto navegable en Tauri 2 | Completada (2027-01-01) | `fase-2-esqueleto` |
+| 3 | MVP funcional en Windows | Pendiente (siguiente) | `fase-3-mvp` |
 | Post-MVP | Capas, medios, búsqueda, exportación, Android, colaboración | Documentado, sin fechas | — |
 
 ## Fase 0 — Baúl de Obsidian (completada)
@@ -41,22 +41,26 @@ Cada fase se ejecuta en orden, con varios commits atómicos en español y push a
 
 **Cierre:** aprobación explícita del usuario, validadores del baúl sin errores, assets y notas normativas publicados. Tag `fase-1-identidad`.
 
-## Fase 2 — Esqueleto navegable (siguiente)
+## Fase 2 — Esqueleto navegable (completada)
 
-**Prerrequisito:** instalar Rust y Visual Studio Build Tools con C++ (con aprobación), y verificar `npm run tauri dev`.
+**Estado (2027-01-01):** completada. Rust `1.101.0`, Cargo `1.101.0` y Visual Studio Build Tools 2022 con `VCTools` quedaron instalados y verificados.
 
-- Proyecto Tauri 2 + React + TypeScript + Vite con lint, formato y pruebas base.
-- Tema oscuro aplicado desde los tokens y fuentes Nova Round y JetBrains Mono empaquetadas localmente.
-- Biblioteca de proyectos, shell de la app y panel lateral.
-- Carpetas de proyecto con manifest, SQLite, migraciones y repositorio de persistencia.
-- Viewport infinito con pan, zoom, culling básico y escena de prueba solo para desarrollo.
-- Cámara persistida por capa; capa “General” creada por defecto.
+- Proyecto Tauri 2.13.1 + React 19.3.1 + TypeScript 5.9.3 estricto + Vite 8.4.6 con ESLint, Prettier, Vitest y Testing Library; Rust con `cargo fmt`, `clippy` y `check`.
+- Tema oscuro aplicado desde [tokens.css](../02_Identidad/assets/tokens.css); Nova Round y JetBrains Mono empaquetadas en `src/assets/fonts/` con licencias OFL, sin red ni Google Fonts.
+- Shell de la app con barra superior, barra de estado y panel lateral de inspector en estado vacío; biblioteca de proyectos con listar, crear y abrir, estados vacíos y manifiestos no legibles reportados.
+- Carpetas portables en `%APPDATA%\com.cairn.app\projects\<ULID>` con `manifest.json` atómico, `project.sqlite`, `assets/` y `backups/`; esquema v1 completo, migraciones transaccionales, capa **General** por defecto, ajustes y cámara.
+- Puente SQLite mínimo en Rust con `rusqlite` (`src-tauri/src/db.rs`), documentado en [ADR-0008](../07_ADRs/ADR-0008-puente-sqlite-rust-minimo.md), tras verificar que `tauri-plugin-sql` no garantizaba transacciones por conexión ni migraciones para rutas dinámicas.
+- Viewport infinito con pan, zoom hacia el puntero, límites `0.2`–`3.0`, culling con margen de precarga del 12 %, LOD `0.6`/`0.4`, escena de desarrollo de 2,000 nodos y cámara persistida por capa con debounce de 500 ms.
+- Pruebas: 27 pruebas en 6 archivos; validadores del baúl sin errores. Medición inicial: 60.18 FPS promedio con 2,000 nodos y 20–29 nodos montados; ver [Evidencia de Fase 2](../09_Calidad/Evidencia_Fase_2.md).
+- Binario release sin instalador generado con `npm run tauri build` (`bundle.active: false`).
 
-**Cierre:** la app arranca en Windows, permite listar proyectos y navegar un tablero vacío con fluidez, sin instalador. Tag `fase-2-esqueleto`.
+**Cierre:** la app arranca en Windows, lista y crea proyectos, abre un tablero vacío con fluidez y conserva la cámara al reabrir, sin instalador ni peticiones de red. Tag `fase-2-esqueleto`.
 
 ## Fase 3 — MVP funcional
 
 **Objetivo:** cumplir todos los [Criterios de aceptación del MVP](Criterios_de_aceptacion_MVP.md).
+
+**Prerrequisito:** Fase 2 completada; Rust, Build Tools y el esqueleto Tauri ya están instalados y verificados.
 
 - CRUD de proyectos.
 - Nodos de texto con editor Markdown en panel lateral y vista previa conmutable.
